@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "dataVersion": 6,
-  "generatedAt": "2026-10-06T14:58:08Z",
+  "dataVersion": 7,
+  "generatedAt": "2026-12-14T04:10:36Z",
   "sources": [
     {
       "name": "YGOPRODeck API v7",
@@ -22,18 +22,18 @@
   "files": {
     "decks": {
       "url": "decks.json",
-      "sha256": "37b45544aeea8ca65ca9259f5fdea78ca40db375a3e8037bd5d115821cd6f159",
+      "sha256": "3f17140b75b9670d432304007c994c6e9bd67b6599fcdbb35ea3ac2e8479d345",
       "size": 832897
     },
     "guides": {
       "url": "guides.json",
-      "sha256": "5f02ac3d128856900cdd151f8cdb185bf95323f1567b84eb3db8367a166a8a28",
+      "sha256": "f440b55b7c21af0aa8cf9c83e5f3be79aed1c4ef797d82c0a4cf2ed1d78f428e",
       "size": 473818
     },
     "banlist": {
       "url": "banlist.json",
-      "sha256": "903d45afca3f27e738609af753b9b98ad7b63b953fb9008d269e7c8eb17dd28e",
-      "size": 52806
+      "sha256": "9698be2bb06710b9e64ae86f71746c04da17903a3899854278292e8360799345",
+      "size": 79647
     }
   }
 }
