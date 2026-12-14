@@ -1,50 +1,46 @@
 """Offline self-check for update_decks.py."""
 import datetime
 
-from update_decks import (AUTHOR, active_decks, build_entry, build_guide, legal, norm, schema,
-                          still_valid, typical)
+from update_decks import active_decks, build, norm
 
 NOW = datetime.datetime(2026, 12, 14, tzinfo=datetime.timezone.utc)
 ids = {norm(f'Card {i}'): i for i in range(1, 30)}
 cards = {i: {'id': i, 'name': f'Card {i}'} for i in range(1, 30)}
-# 13 cards x3 + 1 = 40 main cards, one extra card.
-deck = lambda flex, created='2026-12-10': {
-    'created': created, 'deckType': {'name': 'Test Deck'},
-    'main': [{'card': {'name': f'Card {i}'}, 'amount': 3} for i in range(1, 14)]
-            + [{'card': {'name': f'Card {flex}'}, 'amount': 1}],
-    'extra': [{'card': {'name': 'Card 20'}, 'amount': 1}]}
+banlist = {'version': 'MD-2026-12-04', 'effectiveDate': '2026-12-04T06:00:00Z'}
 
-tops = [deck(14), deck(14), deck(15), deck(16, '2026-09-01')]
-(name, lists), = active_decks(tops, ids, {}, NOW)
-assert name == 'Test Deck' and len(lists) == 3, 'old lists are ignored'
+
+def top(name, created='2026-12-10'):  # 13 cards x3 + 1 = 40 main cards, one extra card
+    return {'created': created, 'deckType': {'name': name},
+            'main': [{'card': {'name': f'Card {i}'}, 'amount': 3} for i in range(1, 14)]
+                    + [{'card': {'name': 'Card 14'}, 'amount': 1}],
+            'extra': [{'card': {'name': 'Card 20'}, 'amount': 1}]}
+
+
+tops = [top(n) for n in ('Fits', 'Outdated', 'Brand New') for _ in range(3)]
+active = active_decks(tops + [top('Old', '2026-09-01')] * 3, ids, {}, NOW)
+assert [name for name, _ in active] == ['Brand New', 'Fits', 'Outdated']
 assert active_decks(tops, ids, {1: 0}, NOW) == [], 'illegal lists are ignored'
-(_, zones), share = typical(lists)
-assert 14 in zones['main'] and legal(zones, {}) and share[1] == 1
 
-written = {
-    'summary': 's', 'strengths': ['a'], 'weaknesses': ['b'],
-    'playstyle': {'overview': 'o', 'goingFirst': 'f', 'goingSecond': 's', 'tips': ['t']},
-    'combos': [{'title': 't', 'turn': 'going-first', 'difficulty': 'beginner', 'summary': 's',
-                'starterCards': ['Card 1'], 'usesNormalSummon': True,
-                'steps': [{'text': 'x', 'cards': ['Card 1', 'Card 20'], 'action': 'search'}],
-                'endBoard': {'cards': ['Card 20'], 'text': 'e', 'interruptions': []},
-                'chokePoints': [{'atStep': 9, 'cards': [], 'text': 'out of range'}]}]}
-guide = build_guide('test-deck', written, ids, zones, {})
-combo = guide['combos'][0]
-assert combo['deckCardIds'] == [1] and combo['extraDeckCardIds'] == [20] and combo['chokePoints'] == []
-try:
-    build_guide('test-deck', written, ids, zones, {20: 0})
-    raise SystemExit('a forbidden combo card must be rejected')
-except AssertionError:
-    pass
+card = lambda i, name=None: {'cardId': i, 'name': name or f'Card {i}', 'qty': 1, 'role': 'starter', 'note': 'viết tay'}
+deck = lambda deck_id: {'id': deck_id, 'name': deck_id, 'contentStatus': 'in-review', 'featuredRank': 9,
+                        'coreCards': [], 'techCards': [card(1)], 'extraDeck': [], 'sources': []}
+guide = lambda deck_id, used: {'deckId': deck_id, 'combos': [
+    {'starterCardIds': [used], 'steps': [{'cardIds': [used]}], 'endBoard': {'cardIds': []}}]}
+decks = [deck('fits'), deck('outdated'), dict(deck('gone'), techCards=[card(1, 'Old Name')]), dict(deck('dead-stub'), contentStatus='stub')]
+guides = [guide('fits', 1), guide('outdated', 25), guide('gone', 1)]
 
-pool = set(zones['main']) | set(zones['extra'])
-assert still_valid(guide, pool, {}) and not still_valid(guide, pool - {20}, {})
-assert not still_valid(dict(guide, author={'name': 'someone else'}), pool, {})
-assert guide['author'] == AUTHOR
-
-entry = build_entry('test-deck', name, 1, zones, share, cards, {1: ('starter', 'n')}, {})
-assert sum(c['qty'] for c in entry['coreCards'] + entry['techCards']) == 40
-assert entry['coreCards'][0]['note'] and all(c['note'] for c in entry['techCards'])
-assert schema({'Card 1'})['$defs']['card']['enum'] == ['Card 1']
+entries, outdated = build(active, decks, guides, cards, banlist, '2026-12-14')
+by_id = {e['id']: e for e in entries}
+assert [e['id'] for e in entries] == ['brand-new', 'fits', 'outdated', 'gone']
+assert outdated == ['outdated'] and by_id['outdated']['techCards'] == [card(1)]
+assert by_id['brand-new']['contentStatus'] == 'stub' and 'featuredRank' not in by_id['brand-new']
+assert [by_id[i]['featuredRank'] for i in ('fits', 'outdated', 'gone')] == [1, 2, 3]
+assert by_id['fits']['techCards'][0]['note'] == 'viết tay', 'a known card keeps its note and zone'
+assert by_id['fits']['banlist']['version'] == 'MD-2026-12-04' and by_id['fits']['extraDeck']
+assert by_id['gone']['techCards'] == [card(1)], 'an upstream rename is picked up'
+stale = dict(entries[0], coreCards=[], techCards=[dict(card(1), note='Có trong 5% danh sách thi đấu gần đây.')])
+notes = {c['note'] for c in build(active, [stale], [], cards, banlist, '2026-12-15')[0][0]['coreCards']}
+assert notes == {'Có trong 100% danh sách thi đấu gần đây.'}, 'our own notes are recomputed'
+# A second run with the same data changes nothing.
+assert build(active, entries, guides, cards, banlist, '2027-01-01')[0] == entries
 print('PASS: update_decks')
