@@ -12,7 +12,7 @@ import collections, datetime, hashlib, json, os, pathlib, re, shutil, subprocess
 from update_banlist import LIMIT, get, passcodes
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-MODEL = 'claude-sonnet-5-5'
+MODEL = 'claude-haiku-5-5'
 AUTHOR = {'name': 'AI (tự động)', 'role': 'generator'}
 DAYS, MIN_LISTS, CORE_SHARE = 30, 3, 0.6
 ROLES = ['starter', 'extender', 'searcher', 'payoff', 'boss', 'engine', 'recursion', 'consistency',
@@ -156,7 +156,7 @@ def generate(request, names):
     env = {k: v for k, v in os.environ.items() if k != 'ANTHROPIC_API_KEY'}
     result = subprocess.run(
         [shutil.which('claude') or 'claude', '-p', '--safe-mode', '--tools', '',
-         '--no-session-persistence', '--model', MODEL, '--effort', 'medium',
+         '--no-session-persistence', '--model', MODEL, '--effort', 'high',
          '--output-format', 'json', '--json-schema', json.dumps(schema(names), separators=(',', ':')),
          '--system-prompt', SYSTEM],
         input=request, capture_output=True, text=True, encoding='utf-8', env=env, timeout=1200)
