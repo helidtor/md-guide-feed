@@ -2,14 +2,14 @@ name: Update banlist
 
 on:
   schedule:
-    # 09:17 UTC = 16:17 in Vietnam, after the usual 06:00-08:30 UTC banlist time.
-    - cron: '17 9 * * *'
+    # Every 3 days (1st, 4th, ... of the month) at 07:07 in Vietnam.
+    - cron: '7 0 */3 * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
-concurrency: update-banlist
+concurrency: update-feed
 
 jobs:
   update:

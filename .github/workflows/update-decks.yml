@@ -1,0 +1,57 @@
+name: Update decks
+
+on:
+  schedule:
+    # Every 15 days (1st and 16th) at 07:37, 13:37 and 19:37 in Vietnam. The later
+    # runs only finish what an earlier one could not write within the usage limit.
+    - cron: '37 0,6,12 1,16 * *'
+  workflow_dispatch:
+    inputs:
+      max_guides:
+        description: 'Limit guide calls for a test run (nothing is published)'
+        required: false
+
+permissions:
+  contents: write
+
+# Shared with the banlist job so the two never push at the same time.
+concurrency: update-feed
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install -g @anthropic-ai/claude-code
+      - run: python3 research/test_update_decks.py
+      - run: python3 research/fetch_cards.py
+      - run: python3 research/update_decks.py
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          MAX_GUIDES: ${{ inputs.max_guides || '' }}
+      - id: validate
+        if: ${{ !inputs.max_guides }}
+        run: python3 research/validate_feed.py
+      - name: Commit and push
+        # Saved guides are kept even after a failure; feed files only after validation.
+        if: ${{ always() && !inputs.max_guides }}
+        run: |
+          if [ "${{ steps.validate.outcome }}" = success ]; then
+            git add manifest.json decks.json guides.json
+          fi
+          git add -A research
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: update decks'
+          git push
+      - name: Keep the output of a limited run for reading
+        if: ${{ inputs.max_guides }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: limited-run
+          path: |
+            decks.json
+            guides.json
+            research/guide_cache.json

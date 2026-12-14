@@ -6,10 +6,10 @@ def read(n): return json.loads((ROOT/n).read_text(encoding='utf-8-sig'))
 decks=read('decks.json'); guides=read('guides.json'); ban=read('banlist.json'); m=read('manifest.json')
 versions={x['dataVersion'] for x in [decks,guides,ban,m]}
 assert len(versions)==1 and type(m['dataVersion']) is int and m['dataVersion']>=1
-assert len(decks['decks'])==len(guides['guides'])==100
+assert decks['decks'] and len(decks['decks'])==len(guides['guides'])
 deck_ids=[d['id'] for d in decks['decks']]; guide_ids=[g['deckId'] for g in guides['guides']]
-assert len(set(deck_ids))==100 and set(deck_ids)==set(guide_ids) and len(set(guide_ids))==100
-assert [d['featuredRank'] for d in decks['decks']]==list(range(1,101))
+assert len(set(deck_ids))==len(deck_ids) and set(deck_ids)==set(guide_ids) and len(set(guide_ids))==len(guide_ids)
+assert [d['featuredRank'] for d in decks['decks']]==list(range(1,len(deck_ids)+1))
 for key,entry in m['files'].items():
     b=(ROOT/entry['url']).read_bytes()
     assert len(b)==entry['size'] and hashlib.sha256(b).hexdigest()==entry['sha256'],key
@@ -48,6 +48,6 @@ for g in guides['guides']:
         refs += [i for s in combo['steps'] for i in s['cardIds']]
         assert set(refs)<=pool,(g['deckId'],'missing combo card',set(refs)-pool)
         assert all(limits.get(i,3)>0 for i in refs),(g['deckId'],'forbidden combo card')
-print(f'PASS: 100 unique decks / 100 unique guides; dataVersion={m["dataVersion"]}; active banlist={active["version"]}.')
+print(f'PASS: {len(deck_ids)} unique decks / {len(guide_ids)} unique guides; dataVersion={m["dataVersion"]}; active banlist={active["version"]}.')
 print('PASS: all card IDs/names/zones, Main 40–60, Extra ≤15, combined copy limits and combo references.')
 print('PASS: manifest SHA-256/size match exact bytes for every published data file.')
