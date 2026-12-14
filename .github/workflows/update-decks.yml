@@ -2,8 +2,8 @@ name: Update decks
 
 on:
   schedule:
-    # 1st and 16th of each month at 07:37 in Vietnam, after the banlist job.
-    - cron: '37 0 1,16 * *'
+    # Every 3 days at 07:37 in Vietnam, half an hour after the banlist job.
+    - cron: '37 0 */3 * *'
   workflow_dispatch:
 
 permissions:
