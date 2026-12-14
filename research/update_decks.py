@@ -156,7 +156,7 @@ def generate(request, names):
     env = {k: v for k, v in os.environ.items() if k != 'ANTHROPIC_API_KEY'}
     result = subprocess.run(
         [shutil.which('claude') or 'claude', '-p', '--safe-mode', '--tools', '',
-         '--no-session-persistence', '--model', MODEL, '--effort', 'low',
+         '--no-session-persistence', '--model', MODEL, '--effort', 'medium',
          '--output-format', 'json', '--json-schema', json.dumps(schema(names), separators=(',', ':')),
          '--system-prompt', SYSTEM],
         input=request, capture_output=True, text=True, encoding='utf-8', env=env, timeout=1200)
