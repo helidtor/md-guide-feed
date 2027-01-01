@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "dataVersion": 15,
+  "dataVersion": 16,
   "decks": [
     {
       "id": "branded-chaos-ritual",
@@ -1823,6 +1823,324 @@
       ]
     },
     {
+      "id": "dark-magician-chaos-ritual",
+      "name": "Dark Magician Chaos Ritual",
+      "contentLanguage": "vi",
+      "aliases": [],
+      "format": "master-duel",
+      "archetypes": [
+        "Dark Magician Chaos Ritual"
+      ],
+      "contentStatus": "stub",
+      "coreCards": [
+        {
+          "cardId": 98684220,
+          "name": "Black Chaos",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 70405001,
+          "name": "Black Luster Soldier - Soldier of Light and Darkness",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 41350417,
+          "name": "Dark Magical Curtain",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 46986414,
+          "name": "Dark Magician",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 97462632,
+          "name": "Griffoh",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 33599853,
+          "name": "Light and Darkness Ritual",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 44001993,
+          "name": "Magician of Dark Chaos - Black Chaos",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 23434538,
+          "name": "Maxx \"C\"",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 24749710,
+          "name": "Mind Shuffle",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 24088928,
+          "name": "Skull Archfiend of Chaos",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 22283204,
+          "name": "The Gaze of Timaeus",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 94145021,
+          "name": "Droll & Lock Bird",
+          "qty": 2,
+          "role": "tech",
+          "note": "Có trong 97% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 42141493,
+          "name": "Mulcharmy Fuwalos",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 97% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 14558127,
+          "name": "Ash Blossom & Joyous Spring",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 94% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 12266229,
+          "name": "Illusion of Chaos",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 94% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 97631303,
+          "name": "Magicians' Souls",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 94% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 7084129,
+          "name": "Magician's Rod",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 91% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 88570003,
+          "name": "Dark Magician, the Pharaoh's Servant",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 83% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 59438930,
+          "name": "Ghost Ogre & Snow Rabbit",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 74% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 77456448,
+          "name": "Spell Shattering Sword",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 71% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 47222536,
+          "name": "Dark Magical Circle",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 66% danh sách thi đấu gần đây."
+        }
+      ],
+      "techCards": [
+        {
+          "cardId": 84192580,
+          "name": "Mulcharmy Purulia",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 57% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 66328392,
+          "name": "Deception of the Sinful Spoils",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 43% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 72270339,
+          "name": "Diabellstar the Black Witch",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 43% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 94845588,
+          "name": "The Hallowed Azamina",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 43% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 80845034,
+          "name": "WANTED: Seeker of Sinful Spoils",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 43% danh sách thi đấu gần đây."
+        }
+      ],
+      "extraDeck": [
+        {
+          "cardId": 59400890,
+          "name": "Dark Magician of Destruction",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 37818794,
+          "name": "Red-Eyes Dark Dragoon",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 29301450,
+          "name": "S:P Little Knight",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 94% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 4993187,
+          "name": "W:P Fancy Ball",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 91% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 27519978,
+          "name": "Charmer Quartet in Bloom",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 89% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 50277355,
+          "name": "Cross-Sheep",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 86% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 37458564,
+          "name": "Cyberse Contract Witch",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 77% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 85059922,
+          "name": "Master of Chaos",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 71% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 45819647,
+          "name": "Selene, Queen of the Master Magicians",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 71% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 7594154,
+          "name": "Zenna's Deceiving Doll Maidens",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 71% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 46396218,
+          "name": "Azamina Ilia Silvia",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 43% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 65741786,
+          "name": "I:P Masquerena",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 43% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 73391962,
+          "name": "Azamina Mu Rcielago",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 40% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 86066372,
+          "name": "Accesscode Talker",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 29% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 8264361,
+          "name": "Dharc the Dark Charmer, Gloomy",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 23% danh sách thi đấu gần đây."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Master Duel Meta: danh sách mẫu Dark Magician Chaos Ritual",
+          "accessed": "2026-12-31",
+          "usage": "data",
+          "url": "https://www.masterduelmeta.com/top-decks/master-i/december-2026/dark-magician-chaos-ritual/aquacust/7oIw-/"
+        }
+      ],
+      "updatedAt": "2026-12-31",
+      "banlist": {
+        "version": "MD-2026-12-04",
+        "effectiveDate": "2026-12-04",
+        "verifiedOn": "2026-12-14"
+      }
+    },
+    {
       "id": "tearlaments",
       "name": "Tearlaments",
       "contentLanguage": "vi",
@@ -2366,324 +2684,6 @@
           "accessed": "2026-12-31",
           "usage": "data",
           "url": "https://www.masterduelmeta.com/top-decks/duelist-cup/15/artmage/legsygo/LDXj-/"
-        }
-      ],
-      "updatedAt": "2026-12-31",
-      "banlist": {
-        "version": "MD-2026-12-04",
-        "effectiveDate": "2026-12-04",
-        "verifiedOn": "2026-12-14"
-      }
-    },
-    {
-      "id": "dark-magician-chaos-ritual",
-      "name": "Dark Magician Chaos Ritual",
-      "contentLanguage": "vi",
-      "aliases": [],
-      "format": "master-duel",
-      "archetypes": [
-        "Dark Magician Chaos Ritual"
-      ],
-      "contentStatus": "stub",
-      "coreCards": [
-        {
-          "cardId": 98684220,
-          "name": "Black Chaos",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 70405001,
-          "name": "Black Luster Soldier - Soldier of Light and Darkness",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 41350417,
-          "name": "Dark Magical Curtain",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 46986414,
-          "name": "Dark Magician",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 97462632,
-          "name": "Griffoh",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 33599853,
-          "name": "Light and Darkness Ritual",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 44001993,
-          "name": "Magician of Dark Chaos - Black Chaos",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 23434538,
-          "name": "Maxx \"C\"",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 24749710,
-          "name": "Mind Shuffle",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 24088928,
-          "name": "Skull Archfiend of Chaos",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 22283204,
-          "name": "The Gaze of Timaeus",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 94145021,
-          "name": "Droll & Lock Bird",
-          "qty": 2,
-          "role": "tech",
-          "note": "Có trong 97% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 42141493,
-          "name": "Mulcharmy Fuwalos",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 97% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 14558127,
-          "name": "Ash Blossom & Joyous Spring",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 94% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 12266229,
-          "name": "Illusion of Chaos",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 94% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 97631303,
-          "name": "Magicians' Souls",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 94% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 7084129,
-          "name": "Magician's Rod",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 91% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 88570003,
-          "name": "Dark Magician, the Pharaoh's Servant",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 83% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 59438930,
-          "name": "Ghost Ogre & Snow Rabbit",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 74% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 77456448,
-          "name": "Spell Shattering Sword",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 71% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 47222536,
-          "name": "Dark Magical Circle",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 66% danh sách thi đấu gần đây."
-        }
-      ],
-      "techCards": [
-        {
-          "cardId": 84192580,
-          "name": "Mulcharmy Purulia",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 57% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 66328392,
-          "name": "Deception of the Sinful Spoils",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 43% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 72270339,
-          "name": "Diabellstar the Black Witch",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 43% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 94845588,
-          "name": "The Hallowed Azamina",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 43% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 80845034,
-          "name": "WANTED: Seeker of Sinful Spoils",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 43% danh sách thi đấu gần đây."
-        }
-      ],
-      "extraDeck": [
-        {
-          "cardId": 59400890,
-          "name": "Dark Magician of Destruction",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 37818794,
-          "name": "Red-Eyes Dark Dragoon",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 29301450,
-          "name": "S:P Little Knight",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 94% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 4993187,
-          "name": "W:P Fancy Ball",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 91% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 27519978,
-          "name": "Charmer Quartet in Bloom",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 89% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 50277355,
-          "name": "Cross-Sheep",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 86% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 37458564,
-          "name": "Cyberse Contract Witch",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 77% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 85059922,
-          "name": "Master of Chaos",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 71% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 45819647,
-          "name": "Selene, Queen of the Master Magicians",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 71% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 7594154,
-          "name": "Zenna's Deceiving Doll Maidens",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 71% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 46396218,
-          "name": "Azamina Ilia Silvia",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 43% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 65741786,
-          "name": "I:P Masquerena",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 43% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 73391962,
-          "name": "Azamina Mu Rcielago",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 40% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 86066372,
-          "name": "Accesscode Talker",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 29% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 8264361,
-          "name": "Dharc the Dark Charmer, Gloomy",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 23% danh sách thi đấu gần đây."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Master Duel Meta: danh sách mẫu Dark Magician Chaos Ritual",
-          "accessed": "2026-12-31",
-          "usage": "data",
-          "url": "https://www.masterduelmeta.com/top-decks/master-i/december-2026/dark-magician-chaos-ritual/aquacust/7oIw-/"
         }
       ],
       "updatedAt": "2026-12-31",
@@ -5429,227 +5429,6 @@
       ]
     },
     {
-      "id": "elfnote",
-      "name": "Elfnote",
-      "contentLanguage": "vi",
-      "aliases": [
-        "Elfnote",
-        "Bài Elfnote"
-      ],
-      "format": "master-duel",
-      "archetypes": [
-        "Elfnote"
-      ],
-      "featuredRank": 11,
-      "playstyleTags": [
-        "midrange",
-        "control",
-        "grind"
-      ],
-      "difficulty": "intermediate",
-      "meta": {
-        "tier": "tier-2",
-        "asOf": "2026-10-01",
-        "source": "editorial",
-        "note": "Nhóm power ngày 01/10/2026; biến thể và tỷ lệ thắng phụ thuộc decklist."
-      },
-      "updatedAt": "2026-10-06",
-      "banlist": {
-        "version": "MD-2026-10-06",
-        "effectiveDate": "2026-10-06",
-        "verifiedOn": "2026-10-06"
-      },
-      "contentStatus": "in-review",
-      "coreCards": [
-        {
-          "cardId": 13597785,
-          "name": "Elfnote Lucina",
-          "qty": 3,
-          "role": "starter",
-          "note": "Tự gọi vào ô giữa, search quái khác."
-        },
-        {
-          "cardId": 59581480,
-          "name": "Elfnote Tinia",
-          "qty": 3,
-          "role": "searcher",
-          "note": "Đặt Continuous Spell từ Deck."
-        },
-        {
-          "cardId": 56651978,
-          "name": "Elfnote Regina",
-          "qty": 3,
-          "role": "extender",
-          "note": "Gửi Elfnote khác để tự gọi; ô giữa gọi quái Deck."
-        },
-        {
-          "cardId": 85976588,
-          "name": "Elfnote Fortuna",
-          "qty": 2,
-          "role": "interruption",
-          "note": "Đặt Continuous Trap, trả Spell/Trap face-up."
-        },
-        {
-          "cardId": 12375297,
-          "name": "Elfnote Power Patron",
-          "qty": 2,
-          "role": "extender",
-          "note": "Tăng Level và Synchro trong Main Phase."
-        },
-        {
-          "cardId": 50590801,
-          "name": "Elfnotes: Aristeia of Trust",
-          "qty": 2,
-          "role": "interruption",
-          "note": "Đổi ô và negate Spell/Trap khi đủ ba Elfnote."
-        },
-        {
-          "cardId": 90880453,
-          "name": "Elfnotes: A Plea for Help",
-          "qty": 3,
-          "role": "protection",
-          "note": "Bảo vệ quái ở ô giữa khỏi target."
-        },
-        {
-          "cardId": 24092792,
-          "name": "Elfnotes: Rhapsodia of Madness",
-          "qty": 2,
-          "role": "engine",
-          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
-        },
-        {
-          "cardId": 64491754,
-          "name": "Elfnotes: Welcome Home",
-          "qty": 2,
-          "role": "engine",
-          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
-        }
-      ],
-      "techCards": [
-        {
-          "cardId": 14558127,
-          "name": "Ash Blossom & Joyous Spring",
-          "qty": 3,
-          "role": "hand-trap",
-          "note": "Ngắt hiệu ứng thêm bài, gửi từ Deck hoặc triệu hồi từ Deck; chọn choke point của đối thủ."
-        },
-        {
-          "cardId": 10045474,
-          "name": "Infinite Impermanence",
-          "qty": 3,
-          "role": "hand-trap",
-          "note": "Negate quái face-up; dùng từ tay khi không điều khiển bài, hoặc úp để tương tác lượt sau."
-        },
-        {
-          "cardId": 65681983,
-          "name": "Crossout Designator",
-          "qty": 1,
-          "role": "protection",
-          "note": "Banish bản trùng tên từ Deck để negate hiệu ứng; chỉ dùng khi build có đúng lá muốn chặn."
-        },
-        {
-          "cardId": 24299458,
-          "name": "Forbidden Droplet",
-          "qty": 2,
-          "role": "board-breaker",
-          "note": "Đổi tài nguyên lấy negate khi đi sau; gửi đúng loại bài để hạn chế đối thủ phản hồi."
-        },
-        {
-          "cardId": 23434538,
-          "name": "Maxx \"C\"",
-          "qty": 1,
-          "role": "hand-trap",
-          "note": "Rút bài khi đối thủ Special Summon; dừng đúng lúc nếu đối thủ có line deck-out."
-        },
-        {
-          "cardId": 42141493,
-          "name": "Mulcharmy Fuwalos",
-          "qty": 3,
-          "role": "hand-trap",
-          "note": "Rút khi đối thủ triệu hồi từ Deck/Extra Deck; cần không điều khiển bài."
-        },
-        {
-          "cardId": 84192580,
-          "name": "Mulcharmy Purulia",
-          "qty": 2,
-          "role": "hand-trap",
-          "note": "Rút khi đối thủ triệu hồi từ tay; đọc giới hạn rút và End Phase."
-        },
-        {
-          "cardId": 27204311,
-          "name": "Nibiru, the Primal Being",
-          "qty": 2,
-          "role": "hand-trap",
-          "note": "Tribute quái khi đối thủ đạt ít nhất năm summon trong Main Phase."
-        },
-        {
-          "cardId": 97268402,
-          "name": "Effect Veiler",
-          "qty": 1,
-          "role": "hand-trap",
-          "note": "Negate quái face-up trong Main Phase đối thủ."
-        }
-      ],
-      "extraDeck": [
-        {
-          "cardId": 42302563,
-          "name": "Elfnote Seraphim Strelitzia",
-          "qty": 3,
-          "role": "boss",
-          "note": "Hồi sinh Elfnote và chỉnh Level."
-        },
-        {
-          "cardId": 5914858,
-          "name": "Junora the Power Patron of Tuning",
-          "qty": 3,
-          "role": "boss",
-          "note": "Đích Synchro của Power Patron."
-        },
-        {
-          "cardId": 27572350,
-          "name": "Bystial Dis Pater",
-          "qty": 3,
-          "role": "extender",
-          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
-        },
-        {
-          "cardId": 84815190,
-          "name": "Baronne de Fleur",
-          "qty": 3,
-          "role": "extender",
-          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
-        },
-        {
-          "cardId": 73580471,
-          "name": "Black Rose Dragon",
-          "qty": 1,
-          "role": "extender",
-          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
-        },
-        {
-          "cardId": 60465049,
-          "name": "Psychic End Punisher",
-          "qty": 1,
-          "role": "extender",
-          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Yu-Gi-Oh! API v7: card effects",
-          "url": "https://db.ygoprodeck.com/api/v7/",
-          "accessed": "2026-10-01",
-          "usage": "fact-check"
-        },
-        {
-          "title": "Master Duel Meta — Forbidden/Limited List: October 6th, 2026",
-          "url": "https://www.masterduelmeta.com/forbidden-limited-list",
-          "accessed": "2026-10-06",
-          "usage": "fact-check"
-        }
-      ]
-    },
-    {
       "id": "clown-crew",
       "name": "Clown Crew",
       "contentLanguage": "vi",
@@ -5661,7 +5440,7 @@
       "archetypes": [
         "Clown Crew"
       ],
-      "featuredRank": 12,
+      "featuredRank": 11,
       "playstyleTags": [
         "control",
         "grind"
@@ -5943,6 +5722,227 @@
           "accessed": "2026-12-31",
           "usage": "data",
           "url": "https://www.masterduelmeta.com/top-decks/duelist-cup-dlv.-max/december-2026/clown-crew/lkobayasi123/04RL6/"
+        }
+      ]
+    },
+    {
+      "id": "elfnote",
+      "name": "Elfnote",
+      "contentLanguage": "vi",
+      "aliases": [
+        "Elfnote",
+        "Bài Elfnote"
+      ],
+      "format": "master-duel",
+      "archetypes": [
+        "Elfnote"
+      ],
+      "featuredRank": 12,
+      "playstyleTags": [
+        "midrange",
+        "control",
+        "grind"
+      ],
+      "difficulty": "intermediate",
+      "meta": {
+        "tier": "tier-2",
+        "asOf": "2026-10-01",
+        "source": "editorial",
+        "note": "Nhóm power ngày 01/10/2026; biến thể và tỷ lệ thắng phụ thuộc decklist."
+      },
+      "updatedAt": "2026-10-06",
+      "banlist": {
+        "version": "MD-2026-10-06",
+        "effectiveDate": "2026-10-06",
+        "verifiedOn": "2026-10-06"
+      },
+      "contentStatus": "in-review",
+      "coreCards": [
+        {
+          "cardId": 13597785,
+          "name": "Elfnote Lucina",
+          "qty": 3,
+          "role": "starter",
+          "note": "Tự gọi vào ô giữa, search quái khác."
+        },
+        {
+          "cardId": 59581480,
+          "name": "Elfnote Tinia",
+          "qty": 3,
+          "role": "searcher",
+          "note": "Đặt Continuous Spell từ Deck."
+        },
+        {
+          "cardId": 56651978,
+          "name": "Elfnote Regina",
+          "qty": 3,
+          "role": "extender",
+          "note": "Gửi Elfnote khác để tự gọi; ô giữa gọi quái Deck."
+        },
+        {
+          "cardId": 85976588,
+          "name": "Elfnote Fortuna",
+          "qty": 2,
+          "role": "interruption",
+          "note": "Đặt Continuous Trap, trả Spell/Trap face-up."
+        },
+        {
+          "cardId": 12375297,
+          "name": "Elfnote Power Patron",
+          "qty": 2,
+          "role": "extender",
+          "note": "Tăng Level và Synchro trong Main Phase."
+        },
+        {
+          "cardId": 50590801,
+          "name": "Elfnotes: Aristeia of Trust",
+          "qty": 2,
+          "role": "interruption",
+          "note": "Đổi ô và negate Spell/Trap khi đủ ba Elfnote."
+        },
+        {
+          "cardId": 90880453,
+          "name": "Elfnotes: A Plea for Help",
+          "qty": 3,
+          "role": "protection",
+          "note": "Bảo vệ quái ở ô giữa khỏi target."
+        },
+        {
+          "cardId": 24092792,
+          "name": "Elfnotes: Rhapsodia of Madness",
+          "qty": 2,
+          "role": "engine",
+          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
+        },
+        {
+          "cardId": 64491754,
+          "name": "Elfnotes: Welcome Home",
+          "qty": 2,
+          "role": "engine",
+          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
+        }
+      ],
+      "techCards": [
+        {
+          "cardId": 14558127,
+          "name": "Ash Blossom & Joyous Spring",
+          "qty": 3,
+          "role": "hand-trap",
+          "note": "Ngắt hiệu ứng thêm bài, gửi từ Deck hoặc triệu hồi từ Deck; chọn choke point của đối thủ."
+        },
+        {
+          "cardId": 10045474,
+          "name": "Infinite Impermanence",
+          "qty": 3,
+          "role": "hand-trap",
+          "note": "Negate quái face-up; dùng từ tay khi không điều khiển bài, hoặc úp để tương tác lượt sau."
+        },
+        {
+          "cardId": 65681983,
+          "name": "Crossout Designator",
+          "qty": 1,
+          "role": "protection",
+          "note": "Banish bản trùng tên từ Deck để negate hiệu ứng; chỉ dùng khi build có đúng lá muốn chặn."
+        },
+        {
+          "cardId": 24299458,
+          "name": "Forbidden Droplet",
+          "qty": 2,
+          "role": "board-breaker",
+          "note": "Đổi tài nguyên lấy negate khi đi sau; gửi đúng loại bài để hạn chế đối thủ phản hồi."
+        },
+        {
+          "cardId": 23434538,
+          "name": "Maxx \"C\"",
+          "qty": 1,
+          "role": "hand-trap",
+          "note": "Rút bài khi đối thủ Special Summon; dừng đúng lúc nếu đối thủ có line deck-out."
+        },
+        {
+          "cardId": 42141493,
+          "name": "Mulcharmy Fuwalos",
+          "qty": 3,
+          "role": "hand-trap",
+          "note": "Rút khi đối thủ triệu hồi từ Deck/Extra Deck; cần không điều khiển bài."
+        },
+        {
+          "cardId": 84192580,
+          "name": "Mulcharmy Purulia",
+          "qty": 2,
+          "role": "hand-trap",
+          "note": "Rút khi đối thủ triệu hồi từ tay; đọc giới hạn rút và End Phase."
+        },
+        {
+          "cardId": 27204311,
+          "name": "Nibiru, the Primal Being",
+          "qty": 2,
+          "role": "hand-trap",
+          "note": "Tribute quái khi đối thủ đạt ít nhất năm summon trong Main Phase."
+        },
+        {
+          "cardId": 97268402,
+          "name": "Effect Veiler",
+          "qty": 1,
+          "role": "hand-trap",
+          "note": "Negate quái face-up trong Main Phase đối thủ."
+        }
+      ],
+      "extraDeck": [
+        {
+          "cardId": 42302563,
+          "name": "Elfnote Seraphim Strelitzia",
+          "qty": 3,
+          "role": "boss",
+          "note": "Hồi sinh Elfnote và chỉnh Level."
+        },
+        {
+          "cardId": 5914858,
+          "name": "Junora the Power Patron of Tuning",
+          "qty": 3,
+          "role": "boss",
+          "note": "Đích Synchro của Power Patron."
+        },
+        {
+          "cardId": 27572350,
+          "name": "Bystial Dis Pater",
+          "qty": 3,
+          "role": "extender",
+          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
+        },
+        {
+          "cardId": 84815190,
+          "name": "Baronne de Fleur",
+          "qty": 3,
+          "role": "extender",
+          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
+        },
+        {
+          "cardId": 73580471,
+          "name": "Black Rose Dragon",
+          "qty": 1,
+          "role": "extender",
+          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
+        },
+        {
+          "cardId": 60465049,
+          "name": "Psychic End Punisher",
+          "qty": 1,
+          "role": "extender",
+          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Yu-Gi-Oh! API v7: card effects",
+          "url": "https://db.ygoprodeck.com/api/v7/",
+          "accessed": "2026-10-01",
+          "usage": "fact-check"
+        },
+        {
+          "title": "Master Duel Meta — Forbidden/Limited List: October 6th, 2026",
+          "url": "https://www.masterduelmeta.com/forbidden-limited-list",
+          "accessed": "2026-10-06",
+          "usage": "fact-check"
         }
       ]
     },
@@ -9397,310 +9397,6 @@
       ]
     },
     {
-      "id": "earth-machine",
-      "name": "Earth Machine",
-      "contentLanguage": "vi",
-      "aliases": [
-        "Earth Machine",
-        "Bài Earth Machine"
-      ],
-      "format": "master-duel",
-      "archetypes": [
-        "Earth Machine"
-      ],
-      "featuredRank": 22,
-      "playstyleTags": [
-        "xyz",
-        "machine",
-        "graveyard"
-      ],
-      "difficulty": "intermediate",
-      "meta": {
-        "tier": "rogue",
-        "asOf": "2026-10-04",
-        "source": "editorial",
-        "note": "MDM: Oct 2026 Master V, 2026-10-02. Có kết quả ladder/giải; không mặc định thuộc Tier List hiện tại."
-      },
-      "updatedAt": "2026-12-31",
-      "banlist": {
-        "version": "MD-2026-12-04",
-        "effectiveDate": "2026-12-04",
-        "verifiedOn": "2026-12-14"
-      },
-      "contentStatus": "in-review",
-      "coreCards": [
-        {
-          "cardId": 43471513,
-          "name": "Convex Knight",
-          "qty": 1,
-          "role": "engine",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 52782439,
-          "name": "Exceptional Schedule",
-          "qty": 3,
-          "role": "engine",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 45116390,
-          "name": "Heavy Armored Knight Babeldecker",
-          "qty": 1,
-          "role": "engine",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 13647631,
-          "name": "Heavy Freight Train Derricrane",
-          "qty": 1,
-          "role": "engine",
-          "note": "Normal Summon Recycler, gửi Heavy Freight Train Derricrane từ Deck vào GY."
-        },
-        {
-          "cardId": 42141493,
-          "name": "Mulcharmy Fuwalos",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 81101309,
-          "name": "Night Train Blue Traveler",
-          "qty": 2,
-          "role": "starter",
-          "note": "Discard Blue Traveler để tìm Revolving Switchyard."
-        },
-        {
-          "cardId": 76136345,
-          "name": "Revolving Switchyard",
-          "qty": 1,
-          "role": "engine",
-          "note": "Discard Blue Traveler để tìm Revolving Switchyard."
-        },
-        {
-          "cardId": 25274141,
-          "name": "Urgent Schedule",
-          "qty": 2,
-          "role": "engine",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 4334811,
-          "name": "Scrap Recycler",
-          "qty": 3,
-          "role": "starter",
-          "note": "Normal Summon Recycler, gửi Heavy Freight Train Derricrane từ Deck vào GY."
-        },
-        {
-          "cardId": 25311006,
-          "name": "Triple Tactics Talent",
-          "qty": 2,
-          "role": "tech",
-          "note": "Có trong 75% danh sách thi đấu gần đây."
-        }
-      ],
-      "techCards": [
-        {
-          "cardId": 94145021,
-          "name": "Droll & Lock Bird",
-          "qty": 1,
-          "role": "hand-trap",
-          "note": "Sau lần thêm bài từ Main Deck đầu tiên, chặn các lần thêm tiếp theo trong lượt."
-        },
-        {
-          "cardId": 23434538,
-          "name": "Maxx \"C\"",
-          "qty": 1,
-          "role": "hand-trap",
-          "note": "Rút theo Special Summon đối thủ sau khi hiệu ứng resolve."
-        },
-        {
-          "cardId": 13567610,
-          "name": "Carnot the Eternal Machine",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 75% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 24299458,
-          "name": "Forbidden Droplet",
-          "qty": 3,
-          "role": "board-breaker",
-          "note": "Gửi bài làm cost để giảm ATK và negate; số quái tương ứng số bài gửi."
-        },
-        {
-          "cardId": 63941210,
-          "name": "Jizukiru, the Star Destroying Kaiju",
-          "qty": 2,
-          "role": "tech",
-          "note": "Có trong 50% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 84192580,
-          "name": "Mulcharmy Purulia",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 50% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 89693655,
-          "name": "Subspace Battle",
-          "qty": 2,
-          "role": "tech",
-          "note": "Có trong 50% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 98829635,
-          "name": "Forbidden Crown",
-          "qty": 2,
-          "role": "tech",
-          "note": "Có trong 38% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 64697431,
-          "name": "Hey, Trunade!",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 38% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 98476659,
-          "name": "Pot of Sloth",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 38% danh sách thi đấu gần đây."
-        }
-      ],
-      "extraDeck": [
-        {
-          "cardId": 10547580,
-          "name": "Ancient Gear Ballista",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 41739381,
-          "name": "Clockwork Knight",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 146746,
-          "name": "Double Headed Anger Knuckle",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 22423493,
-          "name": "Qliphort Genius",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 38354018,
-          "name": "Superdreadnought Rail Cannon Flying Launcher",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 56910167,
-          "name": "Superdreadnought Rail Cannon Gustav Max",
-          "qty": 1,
-          "role": "boss",
-          "note": "Blue Traveler trong GY target Derricrane, gọi cả hai; Xyz Gustav Max bằng hai Level 10."
-        },
-        {
-          "cardId": 92359409,
-          "name": "Superdreadnought Rail Cannon Gustav Rocket",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 26096328,
-          "name": "Superdreadnought Rail Cannon Juggernaut Liebe",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 88% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 90448279,
-          "name": "Divine Arsenal AA-ZEUS - Sky Thunder",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 62% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 49032236,
-          "name": "Number 81: Superdreadnought Rail Cannon Super Dora",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 62% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 72336818,
-          "name": "Pentestag",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 38% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 29301450,
-          "name": "S:P Little Knight",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 38% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 3814632,
-          "name": "Skypalace Gangaridai",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 38% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 77058170,
-          "name": "Underclock Taker",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 38% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 70636044,
-          "name": "Varudras, the Final Bringer of the End Times",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 38% danh sách thi đấu gần đây."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Master Duel Meta — Earth Machine Deck Breakdown",
-          "url": "https://www.masterduelmeta.com/tier-list/deck-types/Earth%20Machine",
-          "accessed": "2026-10-04",
-          "usage": "decklist-and-results"
-        },
-        {
-          "title": "YGOPRODeck API v7 — card effects and passcodes",
-          "url": "https://db.ygoprodeck.com/api/v7/cardinfo.php",
-          "accessed": "2026-10-04",
-          "usage": "fact-check"
-        },
-        {
-          "title": "Master Duel Meta: danh sách mẫu Earth Machine",
-          "accessed": "2026-12-31",
-          "usage": "data",
-          "url": "https://www.masterduelmeta.com/top-decks/rating-duels/december-2026/earth-machine/wiiqwertyuiop/uMk_l/"
-        }
-      ]
-    },
-    {
       "id": "regenesis",
       "name": "Regenesis",
       "contentLanguage": "vi",
@@ -10096,244 +9792,574 @@
       }
     },
     {
-      "id": "magnet-warrior",
-      "name": "Magnet Warrior",
+      "id": "earth-machine",
+      "name": "Earth Machine",
       "contentLanguage": "vi",
       "aliases": [
-        "Magnet Warrior",
-        "Bài Magnet Warrior"
+        "Earth Machine",
+        "Bài Earth Machine"
       ],
       "format": "master-duel",
       "archetypes": [
-        "Magnet Warrior"
+        "Earth Machine"
       ],
-      "featuredRank": 23,
+      "featuredRank": 22,
       "playstyleTags": [
-        "midrange",
-        "grind"
+        "xyz",
+        "machine",
+        "graveyard"
       ],
       "difficulty": "intermediate",
       "meta": {
         "tier": "rogue",
-        "asOf": "2026-10-01",
+        "asOf": "2026-10-04",
         "source": "editorial",
-        "note": "Nhóm power ngày 01/10/2026; biến thể và tỷ lệ thắng phụ thuộc decklist."
+        "note": "MDM: Oct 2026 Master V, 2026-10-02. Có kết quả ladder/giải; không mặc định thuộc Tier List hiện tại."
       },
-      "updatedAt": "2026-10-06",
+      "updatedAt": "2026-12-31",
       "banlist": {
-        "version": "MD-2026-10-06",
-        "effectiveDate": "2026-10-06",
-        "verifiedOn": "2026-10-06"
+        "version": "MD-2026-12-04",
+        "effectiveDate": "2026-12-04",
+        "verifiedOn": "2026-12-14"
       },
       "contentStatus": "in-review",
       "coreCards": [
         {
-          "cardId": 79418928,
-          "name": "Beta The Electromagnet Warrior",
+          "cardId": 43471513,
+          "name": "Convex Knight",
+          "qty": 1,
+          "role": "engine",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 52782439,
+          "name": "Exceptional Schedule",
+          "qty": 3,
+          "role": "engine",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 45116390,
+          "name": "Heavy Armored Knight Babeldecker",
+          "qty": 1,
+          "role": "engine",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 13647631,
+          "name": "Heavy Freight Train Derricrane",
+          "qty": 1,
+          "role": "engine",
+          "note": "Normal Summon Recycler, gửi Heavy Freight Train Derricrane từ Deck vào GY."
+        },
+        {
+          "cardId": 42141493,
+          "name": "Mulcharmy Fuwalos",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 81101309,
+          "name": "Night Train Blue Traveler",
+          "qty": 2,
+          "role": "starter",
+          "note": "Discard Blue Traveler để tìm Revolving Switchyard."
+        },
+        {
+          "cardId": 76136345,
+          "name": "Revolving Switchyard",
+          "qty": 1,
+          "role": "engine",
+          "note": "Discard Blue Traveler để tìm Revolving Switchyard."
+        },
+        {
+          "cardId": 25274141,
+          "name": "Urgent Schedule",
+          "qty": 2,
+          "role": "engine",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 4334811,
+          "name": "Scrap Recycler",
           "qty": 3,
           "role": "starter",
-          "note": "Search Magnet Level 4 trở xuống."
+          "note": "Normal Summon Recycler, gửi Heavy Freight Train Derricrane từ Deck vào GY."
         },
         {
-          "cardId": 42023223,
-          "name": "Alpha The Electromagnet Warrior",
-          "qty": 3,
-          "role": "searcher",
-          "note": "Search Magna Warrior Level 8."
-        },
-        {
-          "cardId": 15502037,
-          "name": "Gamma The Electromagnet Warrior",
+          "cardId": 25311006,
+          "name": "Triple Tactics Talent",
           "qty": 2,
-          "role": "extender",
-          "note": "Gọi Magnet từ tay."
-        },
-        {
-          "cardId": 12262393,
-          "name": "Delta The Magnet Warrior",
-          "qty": 2,
-          "role": "engine",
-          "note": "Gửi Magnet từ Deck vào GY."
-        },
-        {
-          "cardId": 42901635,
-          "name": "Berserkion the Electromagna Warrior",
-          "qty": 1,
-          "role": "boss",
-          "note": "Banish Alpha/Beta/Gamma để tự gọi."
-        },
-        {
-          "cardId": 87814728,
-          "name": "Magnet Warrior Sigma Minus",
-          "qty": 2,
-          "role": "extender",
-          "note": "Fusion từ Rock tay/sân."
-        },
-        {
-          "cardId": 86289475,
-          "name": "Magnet Warrior Omega Plus",
-          "qty": 1,
-          "role": "interruption",
-          "note": "Tribute để úp quái khi EARTH kích hoạt."
-        },
-        {
-          "cardId": 51826619,
-          "name": "Magnet Warrior Sigma Plus",
-          "qty": 2,
-          "role": "engine",
-          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
-        },
-        {
-          "cardId": 54734082,
-          "name": "Magnet Induction",
-          "qty": 2,
-          "role": "engine",
-          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
-        },
-        {
-          "cardId": 4740489,
-          "name": "Magnetic Field",
-          "qty": 2,
-          "role": "engine",
-          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
-        },
-        {
-          "cardId": 77133792,
-          "name": "Magnet Conversion",
-          "qty": 2,
-          "role": "engine",
-          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
-        },
-        {
-          "cardId": 75347539,
-          "name": "Valkyrion the Magna Warrior",
-          "qty": 2,
-          "role": "engine",
-          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
+          "role": "tech",
+          "note": "Có trong 75% danh sách thi đấu gần đây."
         }
       ],
       "techCards": [
         {
-          "cardId": 14558127,
-          "name": "Ash Blossom & Joyous Spring",
-          "qty": 3,
-          "role": "hand-trap",
-          "note": "Ngắt hiệu ứng thêm bài, gửi từ Deck hoặc triệu hồi từ Deck; chọn choke point của đối thủ."
-        },
-        {
-          "cardId": 10045474,
-          "name": "Infinite Impermanence",
-          "qty": 3,
-          "role": "hand-trap",
-          "note": "Negate quái face-up; dùng từ tay khi không điều khiển bài, hoặc úp để tương tác lượt sau."
-        },
-        {
-          "cardId": 65681983,
-          "name": "Crossout Designator",
+          "cardId": 94145021,
+          "name": "Droll & Lock Bird",
           "qty": 1,
-          "role": "protection",
-          "note": "Banish bản trùng tên từ Deck để negate hiệu ứng; chỉ dùng khi build có đúng lá muốn chặn."
-        },
-        {
-          "cardId": 24299458,
-          "name": "Forbidden Droplet",
-          "qty": 2,
-          "role": "board-breaker",
-          "note": "Đổi tài nguyên lấy negate khi đi sau; gửi đúng loại bài để hạn chế đối thủ phản hồi."
+          "role": "hand-trap",
+          "note": "Sau lần thêm bài từ Main Deck đầu tiên, chặn các lần thêm tiếp theo trong lượt."
         },
         {
           "cardId": 23434538,
           "name": "Maxx \"C\"",
           "qty": 1,
           "role": "hand-trap",
-          "note": "Rút bài khi đối thủ Special Summon; dừng đúng lúc nếu đối thủ có line deck-out."
+          "note": "Rút theo Special Summon đối thủ sau khi hiệu ứng resolve."
+        },
+        {
+          "cardId": 13567610,
+          "name": "Carnot the Eternal Machine",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 75% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 24299458,
+          "name": "Forbidden Droplet",
+          "qty": 3,
+          "role": "board-breaker",
+          "note": "Gửi bài làm cost để giảm ATK và negate; số quái tương ứng số bài gửi."
+        },
+        {
+          "cardId": 63941210,
+          "name": "Jizukiru, the Star Destroying Kaiju",
+          "qty": 2,
+          "role": "tech",
+          "note": "Có trong 50% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 84192580,
+          "name": "Mulcharmy Purulia",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 50% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 89693655,
+          "name": "Subspace Battle",
+          "qty": 2,
+          "role": "tech",
+          "note": "Có trong 50% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 98829635,
+          "name": "Forbidden Crown",
+          "qty": 2,
+          "role": "tech",
+          "note": "Có trong 38% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 64697431,
+          "name": "Hey, Trunade!",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 38% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 98476659,
+          "name": "Pot of Sloth",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 38% danh sách thi đấu gần đây."
+        }
+      ],
+      "extraDeck": [
+        {
+          "cardId": 10547580,
+          "name": "Ancient Gear Ballista",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 41739381,
+          "name": "Clockwork Knight",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 146746,
+          "name": "Double Headed Anger Knuckle",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 22423493,
+          "name": "Qliphort Genius",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 38354018,
+          "name": "Superdreadnought Rail Cannon Flying Launcher",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 56910167,
+          "name": "Superdreadnought Rail Cannon Gustav Max",
+          "qty": 1,
+          "role": "boss",
+          "note": "Blue Traveler trong GY target Derricrane, gọi cả hai; Xyz Gustav Max bằng hai Level 10."
+        },
+        {
+          "cardId": 92359409,
+          "name": "Superdreadnought Rail Cannon Gustav Rocket",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 26096328,
+          "name": "Superdreadnought Rail Cannon Juggernaut Liebe",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 88% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 90448279,
+          "name": "Divine Arsenal AA-ZEUS - Sky Thunder",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 62% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 49032236,
+          "name": "Number 81: Superdreadnought Rail Cannon Super Dora",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 62% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 72336818,
+          "name": "Pentestag",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 38% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 29301450,
+          "name": "S:P Little Knight",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 38% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 3814632,
+          "name": "Skypalace Gangaridai",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 38% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 77058170,
+          "name": "Underclock Taker",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 38% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 70636044,
+          "name": "Varudras, the Final Bringer of the End Times",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 38% danh sách thi đấu gần đây."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Master Duel Meta — Earth Machine Deck Breakdown",
+          "url": "https://www.masterduelmeta.com/tier-list/deck-types/Earth%20Machine",
+          "accessed": "2026-10-04",
+          "usage": "decklist-and-results"
+        },
+        {
+          "title": "YGOPRODeck API v7 — card effects and passcodes",
+          "url": "https://db.ygoprodeck.com/api/v7/cardinfo.php",
+          "accessed": "2026-10-04",
+          "usage": "fact-check"
+        },
+        {
+          "title": "Master Duel Meta: danh sách mẫu Earth Machine",
+          "accessed": "2026-12-31",
+          "usage": "data",
+          "url": "https://www.masterduelmeta.com/top-decks/rating-duels/december-2026/earth-machine/wiiqwertyuiop/uMk_l/"
+        }
+      ]
+    },
+    {
+      "id": "gem-knights",
+      "name": "Gem-Knights",
+      "contentLanguage": "vi",
+      "aliases": [
+        "Gem-Knights",
+        "Bài Gem-Knights"
+      ],
+      "format": "master-duel",
+      "archetypes": [
+        "Gem-Knights"
+      ],
+      "featuredRank": 23,
+      "playstyleTags": [
+        "fusion",
+        "combo"
+      ],
+      "difficulty": "intermediate",
+      "meta": {
+        "tier": "rogue",
+        "asOf": "2026-10-04",
+        "source": "editorial",
+        "note": "MDM: Sep 2026 Master I, 2026-09-30. Có kết quả ladder/giải; không mặc định thuộc Tier List hiện tại."
+      },
+      "updatedAt": "2026-12-31",
+      "banlist": {
+        "version": "MD-2026-12-04",
+        "effectiveDate": "2026-12-04",
+        "verifiedOn": "2026-12-14"
+      },
+      "contentStatus": "in-review",
+      "coreCards": [
+        {
+          "cardId": 7394770,
+          "name": "Brilliant Fusion",
+          "qty": 3,
+          "role": "engine",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 27004302,
+          "name": "Gem-Armadillo",
+          "qty": 1,
+          "role": "starter",
+          "note": "Nepyrim cho Normal Summon Gem-Armadillo; Armadillo tìm Quartz."
+        },
+        {
+          "cardId": 24220368,
+          "name": "Gem-Knight Dispersion",
+          "qty": 3,
+          "role": "engine",
+          "note": "Link Nepyrim và Gem-Armadillo thành Phantom Quartz; khi Link Summon tìm Gem-Knight Dispersion."
+        },
+        {
+          "cardId": 1264319,
+          "name": "Gem-Knight Fusion",
+          "qty": 1,
+          "role": "engine",
+          "note": "Normal Summon Nepyrim, tìm Gem-Knight Fusion."
+        },
+        {
+          "cardId": 88225269,
+          "name": "Gem-Knight Hollowcore",
+          "qty": 2,
+          "role": "engine",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 51831560,
+          "name": "Gem-Knight Nepyrim",
+          "qty": 3,
+          "role": "starter",
+          "note": "Normal Summon Nepyrim, tìm Gem-Knight Fusion."
+        },
+        {
+          "cardId": 35622739,
+          "name": "Gem-Knight Quartz",
+          "qty": 3,
+          "role": "engine",
+          "note": "Nepyrim cho Normal Summon Gem-Armadillo; Armadillo tìm Quartz."
+        },
+        {
+          "cardId": 84192580,
+          "name": "Mulcharmy Purulia",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 40597694,
+          "name": "Scatter Fusion",
+          "qty": 1,
+          "role": "engine",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 98476659,
+          "name": "Pot of Sloth",
+          "qty": 2,
+          "role": "tech",
+          "note": "Có trong 83% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 59438930,
+          "name": "Ghost Ogre & Snow Rabbit",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 67% danh sách thi đấu gần đây."
+        }
+      ],
+      "techCards": [
+        {
+          "cardId": 23434538,
+          "name": "Maxx \"C\"",
+          "qty": 1,
+          "role": "hand-trap",
+          "note": "Rút theo Special Summon đối thủ sau khi hiệu ứng resolve."
         },
         {
           "cardId": 42141493,
           "name": "Mulcharmy Fuwalos",
           "qty": 3,
           "role": "hand-trap",
-          "note": "Rút khi đối thủ triệu hồi từ Deck/Extra Deck; cần không điều khiển bài."
+          "note": "Dùng khi không điều khiển bài để rút theo các triệu hồi từ Deck/Extra Deck."
         },
         {
-          "cardId": 84192580,
-          "name": "Mulcharmy Purulia",
+          "cardId": 24299458,
+          "name": "Forbidden Droplet",
+          "qty": 3,
+          "role": "board-breaker",
+          "note": "Gửi bài làm cost để giảm ATK và negate; số quái tương ứng số bài gửi."
+        },
+        {
+          "cardId": 14558127,
+          "name": "Ash Blossom & Joyous Spring",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 33% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 52038441,
+          "name": "Ghost Mourner & Moonlit Chill",
           "qty": 2,
-          "role": "hand-trap",
-          "note": "Rút khi đối thủ triệu hồi từ tay; đọc giới hạn rút và End Phase."
+          "role": "tech",
+          "note": "Có trong 33% danh sách thi đấu gần đây."
         },
         {
-          "cardId": 27204311,
-          "name": "Nibiru, the Primal Being",
-          "qty": 1,
-          "role": "hand-trap",
-          "note": "Tribute quái khi đối thủ đạt ít nhất năm summon trong Main Phase."
+          "cardId": 10045474,
+          "name": "Infinite Impermanence",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 33% danh sách thi đấu gần đây."
         }
       ],
       "extraDeck": [
         {
-          "cardId": 4628897,
-          "name": "Imperion Magnum the Superconductive Battlebot",
-          "qty": 3,
-          "role": "boss",
-          "note": "Fusion dùng hai Magna Warrior."
+          "cardId": 55610199,
+          "name": "Gem-Knight Lady Rose Diamond",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
         },
         {
-          "cardId": 32530043,
-          "name": "Gallant Granite",
-          "qty": 3,
-          "role": "searcher",
-          "note": "Rank 4 tìm Rock."
+          "cardId": 39512984,
+          "name": "Gem-Knight Master Diamond",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
         },
         {
-          "cardId": 84401683,
-          "name": "Gorgonic Guardian",
-          "qty": 3,
-          "role": "interruption",
-          "note": "Rank 3 Rock negate và chỉnh ATK."
-        },
-        {
-          "cardId": 66011101,
-          "name": "Number 60: Dugares the Timeless",
+          "cardId": 25342956,
+          "name": "Gem-Knight Master Diamond Dispersion",
           "qty": 2,
-          "role": "extender",
-          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
+          "role": "utility",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
         },
         {
-          "cardId": 29301450,
-          "name": "S:P Little Knight",
-          "qty": 1,
-          "role": "extender",
-          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
+          "cardId": 24484270,
+          "name": "Gem-Knight Phantom Quartz",
+          "qty": 2,
+          "role": "boss",
+          "note": "Link Nepyrim và Gem-Armadillo thành Phantom Quartz; khi Link Summon tìm Gem-Knight Dispersion."
         },
         {
-          "cardId": 65741786,
-          "name": "I:P Masquerena",
+          "cardId": 93379652,
+          "name": "Gem-Knight Prismaura",
           "qty": 1,
-          "role": "extender",
-          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
+          "role": "utility",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
         },
         {
-          "cardId": 2857636,
-          "name": "Knightmare Phoenix",
+          "cardId": 76614340,
+          "name": "Gem-Knight Ruby",
           "qty": 1,
-          "role": "extender",
-          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
+          "role": "utility",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
         },
         {
-          "cardId": 98127546,
-          "name": "Underworld Goddess of the Closed World",
+          "cardId": 3113836,
+          "name": "Gem-Knight Seraphinite",
           "qty": 1,
-          "role": "extender",
-          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
+          "role": "utility",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 49597193,
+          "name": "Gem-Knight Topaz",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 71616908,
+          "name": "Gem-Knight Amethyst",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 67% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 13108445,
+          "name": "Gem-Knight Aquamarine",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 67% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 19355597,
+          "name": "Gem-Knight Lady Brilliant Diamond",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 67% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 47611119,
+          "name": "Gem-Knight Lady Lapis Lazuli",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 50% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 98462037,
+          "name": "Sky Striker Ace - Azalea",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 50% danh sách thi đấu gần đây."
         }
       ],
       "sources": [
         {
-          "title": "Yu-Gi-Oh! API v7: card effects",
-          "url": "https://db.ygoprodeck.com/api/v7/",
-          "accessed": "2026-10-01",
+          "title": "Master Duel Meta — Gem-Knights Deck Breakdown",
+          "url": "https://www.masterduelmeta.com/tier-list/deck-types/Gem-Knights",
+          "accessed": "2026-10-04",
+          "usage": "decklist-and-results"
+        },
+        {
+          "title": "YGOPRODeck API v7 — card effects and passcodes",
+          "url": "https://db.ygoprodeck.com/api/v7/cardinfo.php",
+          "accessed": "2026-10-04",
           "usage": "fact-check"
+        },
+        {
+          "title": "Master Duel Meta: danh sách mẫu Gem-Knights",
+          "accessed": "2026-12-31",
+          "usage": "data",
+          "url": "https://www.masterduelmeta.com/top-decks/duelist-cup-dlv.-max/december-2026/gem-knights/resh/NFwL4/"
         }
       ]
     },
@@ -11441,30 +11467,32 @@
       }
     },
     {
-      "id": "gem-knights",
-      "name": "Gem-Knights",
+      "id": "vanquish-soul-k9",
+      "name": "Vanquish Soul K9",
       "contentLanguage": "vi",
       "aliases": [
-        "Gem-Knights",
-        "Bài Gem-Knights"
+        "Vanquish Soul K9",
+        "Bài Vanquish Soul K9"
       ],
       "format": "master-duel",
       "archetypes": [
-        "Gem-Knights"
+        "Vanquish Soul",
+        "K9"
       ],
       "featuredRank": 24,
       "playstyleTags": [
-        "fusion",
-        "combo"
+        "midrange",
+        "grind",
+        "hand-trap-heavy"
       ],
       "difficulty": "intermediate",
       "meta": {
-        "tier": "rogue",
-        "asOf": "2026-10-04",
+        "tier": "tier-3",
+        "asOf": "2026-10-01",
         "source": "editorial",
-        "note": "MDM: Sep 2026 Master I, 2026-09-30. Có kết quả ladder/giải; không mặc định thuộc Tier List hiện tại."
+        "note": "Nhóm power ngày 01/10/2026; biến thể và tỷ lệ thắng phụ thuộc decklist."
       },
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2026-12-22",
       "banlist": {
         "version": "MD-2026-12-04",
         "effectiveDate": "2026-12-04",
@@ -11473,238 +11501,274 @@
       "contentStatus": "in-review",
       "coreCards": [
         {
-          "cardId": 7394770,
-          "name": "Brilliant Fusion",
-          "qty": 3,
-          "role": "engine",
+          "cardId": 80181649,
+          "name": "\"A Case for K9\"",
+          "qty": 1,
+          "role": "tech",
           "note": "Có trong 100% danh sách thi đấu gần đây."
         },
         {
-          "cardId": 27004302,
-          "name": "Gem-Armadillo",
+          "cardId": 92248362,
+          "name": "K9-17 Izuna",
+          "qty": 3,
+          "role": "engine",
+          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
+        },
+        {
+          "cardId": 28642461,
+          "name": "K9-66a Jokul",
+          "qty": 2,
+          "role": "extender",
+          "note": "Gọi cùng quái Level 5 trên tay."
+        },
+        {
+          "cardId": 55031170,
+          "name": "K9-66b Lantern",
+          "qty": 1,
+          "role": "recursion",
+          "note": "Gọi cùng K9 Level 5 từ GY."
+        },
+        {
+          "cardId": 53792930,
+          "name": "K9-X Forced Release",
+          "qty": 1,
+          "role": "engine",
+          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
+        },
+        {
+          "cardId": 91025875,
+          "name": "K9-ØØ Lupis",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 32807846,
+          "name": "Reinforcement of the Army",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 54562327,
+          "name": "Stake your Soul!",
           "qty": 1,
           "role": "starter",
-          "note": "Nepyrim cho Normal Summon Gem-Armadillo; Armadillo tìm Quartz."
+          "note": "Reveal thuộc tính để gọi VS."
         },
         {
-          "cardId": 24220368,
-          "name": "Gem-Knight Dispersion",
-          "qty": 3,
-          "role": "engine",
-          "note": "Link Nepyrim và Gem-Armadillo thành Phantom Quartz; khi Link Summon tìm Gem-Knight Dispersion."
-        },
-        {
-          "cardId": 1264319,
-          "name": "Gem-Knight Fusion",
+          "cardId": 91073013,
+          "name": "Vanquish Soul Caesar Valius",
           "qty": 1,
-          "role": "engine",
-          "note": "Normal Summon Nepyrim, tìm Gem-Knight Fusion."
+          "role": "boss",
+          "note": "Xử lý bài khi đủ EARTH/FIRE/DARK."
         },
         {
-          "cardId": 88225269,
-          "name": "Gem-Knight Hollowcore",
-          "qty": 2,
-          "role": "engine",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 51831560,
-          "name": "Gem-Knight Nepyrim",
+          "cardId": 29280200,
+          "name": "Vanquish Soul Dr. Mad Love",
           "qty": 3,
+          "role": "searcher",
+          "note": "Search Spell/Trap VS."
+        },
+        {
+          "cardId": 92895501,
+          "name": "Vanquish Soul Heavy Borger",
+          "qty": 2,
+          "role": "extender",
+          "note": "Đổi quái VS, rút bài hoặc gây damage."
+        },
+        {
+          "cardId": 93156774,
+          "name": "Vanquish Soul Hollie Sue",
+          "qty": 3,
+          "role": "engine",
+          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
+        },
+        {
+          "cardId": 9091064,
+          "name": "Vanquish Soul Jiaolong",
+          "qty": 3,
+          "role": "engine",
+          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
+        },
+        {
+          "cardId": 29302858,
+          "name": "Vanquish Soul Razen",
+          "qty": 2,
           "role": "starter",
-          "note": "Normal Summon Nepyrim, tìm Gem-Knight Fusion."
+          "note": "Search VS và tạo tương tác theo thuộc tính."
         },
         {
-          "cardId": 35622739,
-          "name": "Gem-Knight Quartz",
-          "qty": 3,
-          "role": "engine",
-          "note": "Nepyrim cho Normal Summon Gem-Armadillo; Armadillo tìm Quartz."
-        },
-        {
-          "cardId": 84192580,
-          "name": "Mulcharmy Purulia",
-          "qty": 3,
+          "cardId": 60883493,
+          "name": "Vanquish Soul Snow Devil",
+          "qty": 1,
           "role": "tech",
           "note": "Có trong 100% danh sách thi đấu gần đây."
         },
         {
-          "cardId": 40597694,
-          "name": "Scatter Fusion",
+          "cardId": 35550352,
+          "name": "Vanquish Soul, Start!",
           "qty": 1,
           "role": "engine",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
+          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
         },
         {
-          "cardId": 98476659,
-          "name": "Pot of Sloth",
-          "qty": 2,
+          "cardId": 47960073,
+          "name": "K9-04 Noroi",
+          "qty": 1,
           "role": "tech",
-          "note": "Có trong 83% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 59438930,
-          "name": "Ghost Ogre & Snow Rabbit",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 67% danh sách thi đấu gần đây."
+          "note": "Có trong 86% danh sách thi đấu gần đây."
         }
       ],
       "techCards": [
+        {
+          "cardId": 14558127,
+          "name": "Ash Blossom & Joyous Spring",
+          "qty": 3,
+          "role": "hand-trap",
+          "note": "Ngắt hiệu ứng thêm bài, gửi từ Deck hoặc triệu hồi từ Deck; chọn choke point của đối thủ."
+        },
         {
           "cardId": 23434538,
           "name": "Maxx \"C\"",
           "qty": 1,
           "role": "hand-trap",
-          "note": "Rút theo Special Summon đối thủ sau khi hiệu ứng resolve."
+          "note": "Rút bài khi đối thủ Special Summon; dừng đúng lúc nếu đối thủ có line deck-out."
         },
         {
           "cardId": 42141493,
           "name": "Mulcharmy Fuwalos",
           "qty": 3,
           "role": "hand-trap",
-          "note": "Dùng khi không điều khiển bài để rút theo các triệu hồi từ Deck/Extra Deck."
+          "note": "Rút khi đối thủ triệu hồi từ Deck/Extra Deck; cần không điều khiển bài."
         },
         {
-          "cardId": 24299458,
-          "name": "Forbidden Droplet",
-          "qty": 3,
-          "role": "board-breaker",
-          "note": "Gửi bài làm cost để giảm ATK và negate; số quái tương ứng số bài gửi."
-        },
-        {
-          "cardId": 14558127,
-          "name": "Ash Blossom & Joyous Spring",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 33% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 52038441,
-          "name": "Ghost Mourner & Moonlit Chill",
+          "cardId": 94145021,
+          "name": "Droll & Lock Bird",
           "qty": 2,
           "role": "tech",
-          "note": "Có trong 33% danh sách thi đấu gần đây."
+          "note": "Có trong 57% danh sách thi đấu gần đây."
         },
         {
-          "cardId": 10045474,
-          "name": "Infinite Impermanence",
+          "cardId": 59438930,
+          "name": "Ghost Ogre & Snow Rabbit",
           "qty": 3,
           "role": "tech",
-          "note": "Có trong 33% danh sách thi đấu gần đây."
+          "note": "Có trong 14% danh sách thi đấu gần đây."
         }
       ],
       "extraDeck": [
         {
-          "cardId": 55610199,
-          "name": "Gem-Knight Lady Rose Diamond",
+          "cardId": 61374414,
+          "name": "CXyz N.As.Ch. Knight",
           "qty": 1,
           "role": "tech",
           "note": "Có trong 100% danh sách thi đấu gần đây."
         },
         {
-          "cardId": 39512984,
-          "name": "Gem-Knight Master Diamond",
+          "cardId": 90448279,
+          "name": "Divine Arsenal AA-ZEUS - Sky Thunder",
           "qty": 1,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
+          "role": "extender",
+          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
         },
         {
-          "cardId": 25342956,
-          "name": "Gem-Knight Master Diamond Dispersion",
-          "qty": 2,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
+          "cardId": 27420823,
+          "name": "K9-17 \"Ripper\"",
+          "qty": 1,
+          "role": "interruption",
+          "note": "Search và negate hiệu ứng ở tay/GY."
         },
         {
-          "cardId": 24484270,
-          "name": "Gem-Knight Phantom Quartz",
-          "qty": 2,
+          "cardId": 67515699,
+          "name": "K9-66X \"Jacks\"",
+          "qty": 1,
+          "role": "extender",
+          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
+        },
+        {
+          "cardId": 90303227,
+          "name": "K9-X \"Werewolf\"",
+          "qty": 1,
           "role": "boss",
-          "note": "Link Nepyrim và Gem-Armadillo thành Phantom Quartz; khi Link Summon tìm Gem-Knight Dispersion."
+          "note": "Đích Rank 5 bổ sung."
         },
         {
-          "cardId": 93379652,
-          "name": "Gem-Knight Prismaura",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 76614340,
-          "name": "Gem-Knight Ruby",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 3113836,
-          "name": "Gem-Knight Seraphinite",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 49597193,
-          "name": "Gem-Knight Topaz",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 71616908,
-          "name": "Gem-Knight Amethyst",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 67% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 13108445,
-          "name": "Gem-Knight Aquamarine",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 67% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 19355597,
-          "name": "Gem-Knight Lady Brilliant Diamond",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 67% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 47611119,
-          "name": "Gem-Knight Lady Lapis Lazuli",
+          "cardId": 34876719,
+          "name": "N.As.H. Knight",
           "qty": 1,
           "role": "tech",
-          "note": "Có trong 50% danh sách thi đấu gần đây."
+          "note": "Có trong 100% danh sách thi đấu gần đây."
         },
         {
-          "cardId": 98462037,
-          "name": "Sky Striker Ace - Azalea",
+          "cardId": 2061963,
+          "name": "Number 104: Masquerade",
           "qty": 1,
           "role": "tech",
-          "note": "Có trong 50% danh sách thi đấu gần đây."
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 49456901,
+          "name": "Number C104: Umbral Horror Masquerade",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 28168628,
+          "name": "Rock of the Vanquisher",
+          "qty": 2,
+          "role": "recursion",
+          "note": "Đưa VS từ tay/GY lên sân hoặc lấy lại tay."
+        },
+        {
+          "cardId": 29301450,
+          "name": "S:P Little Knight",
+          "qty": 1,
+          "role": "extender",
+          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
+        },
+        {
+          "cardId": 93039339,
+          "name": "Super Starslayer TY-PHON - Sky Crisis",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 74997493,
+          "name": "Saryuja Skull Dread",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 71% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 64276752,
+          "name": "Arc Rebellion Xyz Dragon",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 57% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 69840739,
+          "name": "Artifact Durendal",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 57% danh sách thi đấu gần đây."
         }
       ],
       "sources": [
         {
-          "title": "Master Duel Meta — Gem-Knights Deck Breakdown",
-          "url": "https://www.masterduelmeta.com/tier-list/deck-types/Gem-Knights",
-          "accessed": "2026-10-04",
-          "usage": "decklist-and-results"
-        },
-        {
-          "title": "YGOPRODeck API v7 — card effects and passcodes",
-          "url": "https://db.ygoprodeck.com/api/v7/cardinfo.php",
-          "accessed": "2026-10-04",
+          "title": "Yu-Gi-Oh! API v7: card effects",
+          "url": "https://db.ygoprodeck.com/api/v7/",
+          "accessed": "2026-10-01",
           "usage": "fact-check"
         },
         {
-          "title": "Master Duel Meta: danh sách mẫu Gem-Knights",
-          "accessed": "2026-12-31",
+          "title": "Master Duel Meta: danh sách mẫu Vanquish Soul K9",
+          "accessed": "2026-12-22",
           "usage": "data",
-          "url": "https://www.masterduelmeta.com/top-decks/duelist-cup-dlv.-max/december-2026/gem-knights/resh/NFwL4/"
+          "url": "https://www.masterduelmeta.com/top-decks/duelist-cup-dlv.-max/december-2026/vanquish-soul-k9/cậu-bé-mùa-đông-❄️/lMnwP/"
         }
       ]
     },
@@ -12093,6 +12157,552 @@
       ]
     },
     {
+      "id": "labrynth",
+      "name": "Labrynth",
+      "contentLanguage": "vi",
+      "aliases": [
+        "Labrynth",
+        "Bài Labrynth"
+      ],
+      "format": "master-duel",
+      "archetypes": [
+        "Labrynth"
+      ],
+      "featuredRank": 26,
+      "playstyleTags": [
+        "control",
+        "trap-heavy",
+        "grind"
+      ],
+      "difficulty": "intermediate",
+      "meta": {
+        "tier": "rogue",
+        "asOf": "2026-10-04",
+        "source": "editorial",
+        "note": "MDM: Oct 2026 Master I, 2026-10-01. Có kết quả ladder/giải; không mặc định thuộc Tier List hiện tại."
+      },
+      "updatedAt": "2026-12-22",
+      "banlist": {
+        "version": "MD-2026-12-04",
+        "effectiveDate": "2026-12-04",
+        "verifiedOn": "2026-12-14"
+      },
+      "contentStatus": "in-review",
+      "coreCards": [
+        {
+          "cardId": 1225009,
+          "name": "Arianna the Labrynth Servant",
+          "qty": 3,
+          "role": "starter",
+          "note": "Normal Summon Arianna, tìm Big Welcome Labrynth."
+        },
+        {
+          "cardId": 92714517,
+          "name": "Big Welcome Labrynth",
+          "qty": 3,
+          "role": "engine",
+          "note": "Normal Summon Arianna, tìm Big Welcome Labrynth."
+        },
+        {
+          "cardId": 30748475,
+          "name": "Destructive Daruma Karma Cannon",
+          "qty": 2,
+          "role": "engine",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 37629703,
+          "name": "Labrynth Chandraglier",
+          "qty": 2,
+          "role": "engine",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 2511,
+          "name": "Labrynth Cooclock",
+          "qty": 1,
+          "role": "engine",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 74018812,
+          "name": "Labrynth Stovie Torbie",
+          "qty": 2,
+          "role": "engine",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 81497285,
+          "name": "Lady Labrynth of the Silver Castle",
+          "qty": 2,
+          "role": "engine",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 2347656,
+          "name": "Lovely Labrynth of the Silver Castle",
+          "qty": 1,
+          "role": "engine",
+          "note": "Big Welcome gọi Lovely từ Deck rồi trả Arianna về tay; xử lý trigger Lovely khi quái rời sân bởi Trap."
+        },
+        {
+          "cardId": 6351147,
+          "name": "Transaction Rollback",
+          "qty": 2,
+          "role": "engine",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 22377092,
+          "name": "Trap Holic",
+          "qty": 2,
+          "role": "engine",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 80101899,
+          "name": "Trap Trick",
+          "qty": 2,
+          "role": "engine",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 5380979,
+          "name": "Welcome Labrynth",
+          "qty": 2,
+          "role": "engine",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 73602965,
+          "name": "Arias the Labrynth Butler",
+          "qty": 2,
+          "role": "engine",
+          "note": "Có trong 83% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 83326048,
+          "name": "Dimensional Barrier",
+          "qty": 2,
+          "role": "engine",
+          "note": "Có trong 83% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 41165831,
+          "name": "Unchained Soul of Sharvara",
+          "qty": 1,
+          "role": "engine",
+          "note": "Có trong 33% danh sách thi đấu gần đây."
+        }
+      ],
+      "techCards": [
+        {
+          "cardId": 40366667,
+          "name": "Dominus Impulse",
+          "qty": 3,
+          "role": "utility",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 6325660,
+          "name": "Dominus Spark",
+          "qty": 3,
+          "role": "utility",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 23434538,
+          "name": "Maxx \"C\"",
+          "qty": 1,
+          "role": "hand-trap",
+          "note": "Rút theo Special Summon đối thủ sau khi hiệu ứng resolve."
+        },
+        {
+          "cardId": 58053438,
+          "name": "Songs of the Dominators",
+          "qty": 3,
+          "role": "utility",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 33995387,
+          "name": "Hero's Rule 1: Five Freedoms",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 50% danh sách thi đấu gần đây."
+        }
+      ],
+      "extraDeck": [
+        {
+          "cardId": 93039339,
+          "name": "Super Starslayer TY-PHON - Sky Crisis",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 83% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 71607202,
+          "name": "Muckraker From the Underworld",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 67% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 4731783,
+          "name": "A Bao A Qu, the Lightless Shadow",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 50% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 22850702,
+          "name": "Chaos Angel",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 50% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 90091224,
+          "name": "Dark Rebellion Xyz Dragon, Four Heavenly Dragons",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 50% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 46772449,
+          "name": "Evilswarm Exciton Knight",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 50% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 91279700,
+          "name": "Evilswarm Ophion",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 50% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 29301450,
+          "name": "S:P Little Knight",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 50% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 29479265,
+          "name": "Unchained Abomination",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 50% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 24269961,
+          "name": "Unchained Soul Lord of Yama",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 50% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 93084621,
+          "name": "Unchained Soul of Anguish",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 50% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 67680512,
+          "name": "Unchained Soul of Rage",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 50% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 4993187,
+          "name": "W:P Fancy Ball",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 50% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 12067160,
+          "name": "Gorgon of Zilofthonia",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 33% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 21419436,
+          "name": "Unchained Soul of Abominable Rage",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 33% danh sách thi đấu gần đây."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Master Duel Meta — Labrynth Deck Breakdown",
+          "url": "https://www.masterduelmeta.com/tier-list/deck-types/Labrynth",
+          "accessed": "2026-10-04",
+          "usage": "decklist-and-results"
+        },
+        {
+          "title": "YGOPRODeck API v7 — card effects and passcodes",
+          "url": "https://db.ygoprodeck.com/api/v7/cardinfo.php",
+          "accessed": "2026-10-04",
+          "usage": "fact-check"
+        },
+        {
+          "title": "Master Duel Meta: danh sách mẫu Labrynth",
+          "accessed": "2026-12-22",
+          "usage": "data",
+          "url": "https://www.masterduelmeta.com/top-decks/duelist-cup-stage-2-win-streaks/december-2026/labrynth/fish✧˚.🐟⋆/u6AAS/"
+        }
+      ]
+    },
+    {
+      "id": "magnet-warrior",
+      "name": "Magnet Warrior",
+      "contentLanguage": "vi",
+      "aliases": [
+        "Magnet Warrior",
+        "Bài Magnet Warrior"
+      ],
+      "format": "master-duel",
+      "archetypes": [
+        "Magnet Warrior"
+      ],
+      "featuredRank": 27,
+      "playstyleTags": [
+        "midrange",
+        "grind"
+      ],
+      "difficulty": "intermediate",
+      "meta": {
+        "tier": "rogue",
+        "asOf": "2026-10-01",
+        "source": "editorial",
+        "note": "Nhóm power ngày 01/10/2026; biến thể và tỷ lệ thắng phụ thuộc decklist."
+      },
+      "updatedAt": "2026-10-06",
+      "banlist": {
+        "version": "MD-2026-10-06",
+        "effectiveDate": "2026-10-06",
+        "verifiedOn": "2026-10-06"
+      },
+      "contentStatus": "in-review",
+      "coreCards": [
+        {
+          "cardId": 79418928,
+          "name": "Beta The Electromagnet Warrior",
+          "qty": 3,
+          "role": "starter",
+          "note": "Search Magnet Level 4 trở xuống."
+        },
+        {
+          "cardId": 42023223,
+          "name": "Alpha The Electromagnet Warrior",
+          "qty": 3,
+          "role": "searcher",
+          "note": "Search Magna Warrior Level 8."
+        },
+        {
+          "cardId": 15502037,
+          "name": "Gamma The Electromagnet Warrior",
+          "qty": 2,
+          "role": "extender",
+          "note": "Gọi Magnet từ tay."
+        },
+        {
+          "cardId": 12262393,
+          "name": "Delta The Magnet Warrior",
+          "qty": 2,
+          "role": "engine",
+          "note": "Gửi Magnet từ Deck vào GY."
+        },
+        {
+          "cardId": 42901635,
+          "name": "Berserkion the Electromagna Warrior",
+          "qty": 1,
+          "role": "boss",
+          "note": "Banish Alpha/Beta/Gamma để tự gọi."
+        },
+        {
+          "cardId": 87814728,
+          "name": "Magnet Warrior Sigma Minus",
+          "qty": 2,
+          "role": "extender",
+          "note": "Fusion từ Rock tay/sân."
+        },
+        {
+          "cardId": 86289475,
+          "name": "Magnet Warrior Omega Plus",
+          "qty": 1,
+          "role": "interruption",
+          "note": "Tribute để úp quái khi EARTH kích hoạt."
+        },
+        {
+          "cardId": 51826619,
+          "name": "Magnet Warrior Sigma Plus",
+          "qty": 2,
+          "role": "engine",
+          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
+        },
+        {
+          "cardId": 54734082,
+          "name": "Magnet Induction",
+          "qty": 2,
+          "role": "engine",
+          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
+        },
+        {
+          "cardId": 4740489,
+          "name": "Magnetic Field",
+          "qty": 2,
+          "role": "engine",
+          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
+        },
+        {
+          "cardId": 77133792,
+          "name": "Magnet Conversion",
+          "qty": 2,
+          "role": "engine",
+          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
+        },
+        {
+          "cardId": 75347539,
+          "name": "Valkyrion the Magna Warrior",
+          "qty": 2,
+          "role": "engine",
+          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
+        }
+      ],
+      "techCards": [
+        {
+          "cardId": 14558127,
+          "name": "Ash Blossom & Joyous Spring",
+          "qty": 3,
+          "role": "hand-trap",
+          "note": "Ngắt hiệu ứng thêm bài, gửi từ Deck hoặc triệu hồi từ Deck; chọn choke point của đối thủ."
+        },
+        {
+          "cardId": 10045474,
+          "name": "Infinite Impermanence",
+          "qty": 3,
+          "role": "hand-trap",
+          "note": "Negate quái face-up; dùng từ tay khi không điều khiển bài, hoặc úp để tương tác lượt sau."
+        },
+        {
+          "cardId": 65681983,
+          "name": "Crossout Designator",
+          "qty": 1,
+          "role": "protection",
+          "note": "Banish bản trùng tên từ Deck để negate hiệu ứng; chỉ dùng khi build có đúng lá muốn chặn."
+        },
+        {
+          "cardId": 24299458,
+          "name": "Forbidden Droplet",
+          "qty": 2,
+          "role": "board-breaker",
+          "note": "Đổi tài nguyên lấy negate khi đi sau; gửi đúng loại bài để hạn chế đối thủ phản hồi."
+        },
+        {
+          "cardId": 23434538,
+          "name": "Maxx \"C\"",
+          "qty": 1,
+          "role": "hand-trap",
+          "note": "Rút bài khi đối thủ Special Summon; dừng đúng lúc nếu đối thủ có line deck-out."
+        },
+        {
+          "cardId": 42141493,
+          "name": "Mulcharmy Fuwalos",
+          "qty": 3,
+          "role": "hand-trap",
+          "note": "Rút khi đối thủ triệu hồi từ Deck/Extra Deck; cần không điều khiển bài."
+        },
+        {
+          "cardId": 84192580,
+          "name": "Mulcharmy Purulia",
+          "qty": 2,
+          "role": "hand-trap",
+          "note": "Rút khi đối thủ triệu hồi từ tay; đọc giới hạn rút và End Phase."
+        },
+        {
+          "cardId": 27204311,
+          "name": "Nibiru, the Primal Being",
+          "qty": 1,
+          "role": "hand-trap",
+          "note": "Tribute quái khi đối thủ đạt ít nhất năm summon trong Main Phase."
+        }
+      ],
+      "extraDeck": [
+        {
+          "cardId": 4628897,
+          "name": "Imperion Magnum the Superconductive Battlebot",
+          "qty": 3,
+          "role": "boss",
+          "note": "Fusion dùng hai Magna Warrior."
+        },
+        {
+          "cardId": 32530043,
+          "name": "Gallant Granite",
+          "qty": 3,
+          "role": "searcher",
+          "note": "Rank 4 tìm Rock."
+        },
+        {
+          "cardId": 84401683,
+          "name": "Gorgonic Guardian",
+          "qty": 3,
+          "role": "interruption",
+          "note": "Rank 3 Rock negate và chỉnh ATK."
+        },
+        {
+          "cardId": 66011101,
+          "name": "Number 60: Dugares the Timeless",
+          "qty": 2,
+          "role": "extender",
+          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
+        },
+        {
+          "cardId": 29301450,
+          "name": "S:P Little Knight",
+          "qty": 1,
+          "role": "extender",
+          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
+        },
+        {
+          "cardId": 65741786,
+          "name": "I:P Masquerena",
+          "qty": 1,
+          "role": "extender",
+          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
+        },
+        {
+          "cardId": 2857636,
+          "name": "Knightmare Phoenix",
+          "qty": 1,
+          "role": "extender",
+          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
+        },
+        {
+          "cardId": 98127546,
+          "name": "Underworld Goddess of the Closed World",
+          "qty": 1,
+          "role": "extender",
+          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Yu-Gi-Oh! API v7: card effects",
+          "url": "https://db.ygoprodeck.com/api/v7/",
+          "accessed": "2026-10-01",
+          "usage": "fact-check"
+        }
+      ]
+    },
+    {
       "id": "runick",
       "name": "Runick",
       "contentLanguage": "vi",
@@ -12104,7 +12714,7 @@
       "archetypes": [
         "Runick"
       ],
-      "featuredRank": 26,
+      "featuredRank": 28,
       "playstyleTags": [
         "control",
         "fusion",
@@ -12728,32 +13338,31 @@
       }
     },
     {
-      "id": "vanquish-soul-k9",
-      "name": "Vanquish Soul K9",
+      "id": "tenpai-dragon",
+      "name": "Tenpai Dragon",
       "contentLanguage": "vi",
       "aliases": [
-        "Vanquish Soul K9",
-        "Bài Vanquish Soul K9"
+        "Tenpai Dragon",
+        "Bài Tenpai Dragon"
       ],
       "format": "master-duel",
       "archetypes": [
-        "Vanquish Soul",
-        "K9"
+        "Tenpai Dragon"
       ],
-      "featuredRank": 27,
+      "featuredRank": 29,
       "playstyleTags": [
-        "midrange",
-        "grind",
-        "hand-trap-heavy"
+        "going-second",
+        "otk",
+        "synchro"
       ],
       "difficulty": "intermediate",
       "meta": {
-        "tier": "tier-3",
-        "asOf": "2026-10-01",
+        "tier": "rogue",
+        "asOf": "2026-10-04",
         "source": "editorial",
-        "note": "Nhóm power ngày 01/10/2026; biến thể và tỷ lệ thắng phụ thuộc decklist."
+        "note": "MDM: Sep 2026 Master I, 2026-09-20. Có kết quả ladder/giải; không mặc định thuộc Tier List hiện tại."
       },
-      "updatedAt": "2026-12-22",
+      "updatedAt": "2027-01-01",
       "banlist": {
         "version": "MD-2026-12-04",
         "effectiveDate": "2026-12-04",
@@ -12762,274 +13371,273 @@
       "contentStatus": "in-review",
       "coreCards": [
         {
-          "cardId": 80181649,
-          "name": "\"A Case for K9\"",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 92248362,
-          "name": "K9-17 Izuna",
+          "cardId": 70088809,
+          "name": "Fydraulis Harmonia",
           "qty": 3,
           "role": "engine",
-          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
+          "note": "Có trong 100% danh sách thi đấu gần đây."
         },
         {
-          "cardId": 28642461,
-          "name": "K9-66a Jokul",
-          "qty": 2,
-          "role": "extender",
-          "note": "Gọi cùng quái Level 5 trên tay."
-        },
-        {
-          "cardId": 55031170,
-          "name": "K9-66b Lantern",
-          "qty": 1,
-          "role": "recursion",
-          "note": "Gọi cùng K9 Level 5 từ GY."
-        },
-        {
-          "cardId": 53792930,
-          "name": "K9-X Forced Release",
+          "cardId": 66730191,
+          "name": "Sangen Kaimen",
           "qty": 1,
           "role": "engine",
-          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
+          "note": "Normal Summon Paidra, tìm Sangen Kaimen."
         },
         {
-          "cardId": 91025875,
-          "name": "K9-ØØ Lupis",
+          "cardId": 30336082,
+          "name": "Sangen Summoning",
           "qty": 1,
-          "role": "tech",
+          "role": "engine",
           "note": "Có trong 100% danh sách thi đấu gần đây."
         },
         {
-          "cardId": 32807846,
-          "name": "Reinforcement of the Army",
+          "cardId": 91810826,
+          "name": "Tenpai Dragon Chundra",
           "qty": 1,
-          "role": "tech",
+          "role": "engine",
+          "note": "Trong Battle Phase, dùng Kaimen tìm rồi Special Summon Chundra; chỉ thêm hiệu ứng triệu hồi khi kích hoạt trong Battle Phase."
+        },
+        {
+          "cardId": 65326118,
+          "name": "Tenpai Dragon Fadra",
+          "qty": 1,
+          "role": "engine",
+          "note": "Cho Chundra chiến đấu; đầu Damage Step gọi Fadra từ Deck. Ngoài Damage Step, dùng Quick Effect Synchro Bident bằng Chundra và Paidra."
+        },
+        {
+          "cardId": 23657016,
+          "name": "Tenpai Dragon Genroku",
+          "qty": 2,
+          "role": "engine",
           "note": "Có trong 100% danh sách thi đấu gần đây."
         },
         {
-          "cardId": 54562327,
-          "name": "Stake your Soul!",
-          "qty": 1,
+          "cardId": 39931513,
+          "name": "Tenpai Dragon Paidra",
+          "qty": 3,
           "role": "starter",
-          "note": "Reveal thuộc tính để gọi VS."
-        },
-        {
-          "cardId": 91073013,
-          "name": "Vanquish Soul Caesar Valius",
-          "qty": 1,
-          "role": "boss",
-          "note": "Xử lý bài khi đủ EARTH/FIRE/DARK."
-        },
-        {
-          "cardId": 29280200,
-          "name": "Vanquish Soul Dr. Mad Love",
-          "qty": 3,
-          "role": "searcher",
-          "note": "Search Spell/Trap VS."
-        },
-        {
-          "cardId": 92895501,
-          "name": "Vanquish Soul Heavy Borger",
-          "qty": 2,
-          "role": "extender",
-          "note": "Đổi quái VS, rút bài hoặc gây damage."
-        },
-        {
-          "cardId": 93156774,
-          "name": "Vanquish Soul Hollie Sue",
-          "qty": 3,
-          "role": "engine",
-          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
-        },
-        {
-          "cardId": 9091064,
-          "name": "Vanquish Soul Jiaolong",
-          "qty": 3,
-          "role": "engine",
-          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
-        },
-        {
-          "cardId": 29302858,
-          "name": "Vanquish Soul Razen",
-          "qty": 2,
-          "role": "starter",
-          "note": "Search VS và tạo tương tác theo thuộc tính."
-        },
-        {
-          "cardId": 60883493,
-          "name": "Vanquish Soul Snow Devil",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 35550352,
-          "name": "Vanquish Soul, Start!",
-          "qty": 1,
-          "role": "engine",
-          "note": "Hỗ trợ engine; đọc hiệu ứng và khóa triệu hồi trước khi nối vào line cơ bản."
-        },
-        {
-          "cardId": 47960073,
-          "name": "K9-04 Noroi",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 86% danh sách thi đấu gần đây."
+          "note": "Normal Summon Paidra, tìm Sangen Kaimen."
         }
       ],
       "techCards": [
         {
-          "cardId": 14558127,
-          "name": "Ash Blossom & Joyous Spring",
+          "cardId": 40366667,
+          "name": "Dominus Impulse",
           "qty": 3,
-          "role": "hand-trap",
-          "note": "Ngắt hiệu ứng thêm bài, gửi từ Deck hoặc triệu hồi từ Deck; chọn choke point của đối thủ."
+          "role": "utility",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 59438930,
+          "name": "Ghost Ogre & Snow Rabbit",
+          "qty": 2,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
         },
         {
           "cardId": 23434538,
           "name": "Maxx \"C\"",
           "qty": 1,
           "role": "hand-trap",
-          "note": "Rút bài khi đối thủ Special Summon; dừng đúng lúc nếu đối thủ có line deck-out."
+          "note": "Rút theo Special Summon đối thủ sau khi hiệu ứng resolve."
         },
         {
           "cardId": 42141493,
           "name": "Mulcharmy Fuwalos",
           "qty": 3,
           "role": "hand-trap",
-          "note": "Rút khi đối thủ triệu hồi từ Deck/Extra Deck; cần không điều khiển bài."
+          "note": "Dùng khi không điều khiển bài để rút theo các triệu hồi từ Deck/Extra Deck."
+        },
+        {
+          "cardId": 84192580,
+          "name": "Mulcharmy Purulia",
+          "qty": 3,
+          "role": "hand-trap",
+          "note": "Dùng khi không điều khiển bài để rút theo các triệu hồi từ tay."
+        },
+        {
+          "cardId": 98476659,
+          "name": "Pot of Sloth",
+          "qty": 3,
+          "role": "utility",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 14558127,
+          "name": "Ash Blossom & Joyous Spring",
+          "qty": 3,
+          "role": "hand-trap",
+          "note": "Chặn thêm bài, gửi từ Deck hoặc Special Summon từ Deck; chọn đúng hiệu ứng đối thủ."
         },
         {
           "cardId": 94145021,
           "name": "Droll & Lock Bird",
           "qty": 2,
-          "role": "tech",
-          "note": "Có trong 57% danh sách thi đấu gần đây."
+          "role": "hand-trap",
+          "note": "Sau lần thêm bài từ Main Deck đầu tiên, chặn các lần thêm tiếp theo trong lượt."
         },
         {
-          "cardId": 59438930,
-          "name": "Ghost Ogre & Snow Rabbit",
+          "cardId": 18144507,
+          "name": "Harpie's Feather Duster",
+          "qty": 1,
+          "role": "board-breaker",
+          "note": "Phá toàn bộ Spell/Trap đối thủ."
+        },
+        {
+          "cardId": 19613556,
+          "name": "Heavy Storm",
+          "qty": 1,
+          "role": "board-breaker",
+          "note": "Phá toàn bộ Spell/Trap cả hai bên; cân nhắc engine trên sân mình."
+        },
+        {
+          "cardId": 33854624,
+          "name": "Bystial Magnamhut",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 50% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 14532163,
+          "name": "Lightning Storm",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 50% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 12580477,
+          "name": "Raigeki",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 33% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 46565218,
+          "name": "Santa Claws",
           "qty": 3,
           "role": "tech",
-          "note": "Có trong 14% danh sách thi đấu gần đây."
+          "note": "Có trong 33% danh sách thi đấu gần đây."
         }
       ],
       "extraDeck": [
         {
-          "cardId": 61374414,
-          "name": "CXyz N.As.Ch. Knight",
+          "cardId": 93125329,
+          "name": "Golden Cloud Beast - Malong",
           "qty": 1,
-          "role": "tech",
+          "role": "utility",
           "note": "Có trong 100% danh sách thi đấu gần đây."
         },
         {
-          "cardId": 90448279,
-          "name": "Divine Arsenal AA-ZEUS - Sky Thunder",
+          "cardId": 48815792,
+          "name": "Hiita the Fire Charmer, Ablaze",
           "qty": 1,
-          "role": "extender",
-          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
-        },
-        {
-          "cardId": 27420823,
-          "name": "K9-17 \"Ripper\"",
-          "qty": 1,
-          "role": "interruption",
-          "note": "Search và negate hiệu ứng ở tay/GY."
-        },
-        {
-          "cardId": 67515699,
-          "name": "K9-66X \"Jacks\"",
-          "qty": 1,
-          "role": "extender",
-          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
-        },
-        {
-          "cardId": 90303227,
-          "name": "K9-X \"Werewolf\"",
-          "qty": 1,
-          "role": "boss",
-          "note": "Đích Rank 5 bổ sung."
-        },
-        {
-          "cardId": 34876719,
-          "name": "N.As.H. Knight",
-          "qty": 1,
-          "role": "tech",
+          "role": "utility",
           "note": "Có trong 100% danh sách thi đấu gần đây."
         },
         {
-          "cardId": 2061963,
-          "name": "Number 104: Masquerade",
+          "cardId": 87837090,
+          "name": "Kuibelt the Blade Dragon",
           "qty": 1,
-          "role": "tech",
+          "role": "utility",
           "note": "Có trong 100% danh sách thi đấu gần đây."
         },
         {
-          "cardId": 49456901,
-          "name": "Number C104: Umbral Horror Masquerade",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 28168628,
-          "name": "Rock of the Vanquisher",
+          "cardId": 82570174,
+          "name": "Sangenpai Bident Dragion",
           "qty": 2,
-          "role": "recursion",
-          "note": "Đưa VS từ tay/GY lên sân hoặc lấy lại tay."
+          "role": "boss",
+          "note": "Cho Chundra chiến đấu; đầu Damage Step gọi Fadra từ Deck. Ngoài Damage Step, dùng Quick Effect Synchro Bident bằng Chundra và Paidra."
+        },
+        {
+          "cardId": 18969888,
+          "name": "Sangenpai Transcendent Dragion",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 39402797,
+          "name": "Trident Dragion",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 80696379,
+          "name": "Odd-Eyes Meteorburst Dragon",
+          "qty": 1,
+          "role": "utility",
+          "note": "Có trong 83% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 2772337,
+          "name": "Promethean Princess, Bestower of Flames",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 83% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 98506199,
+          "name": "Wind Pegasus @Ignister",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 83% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 60465049,
+          "name": "Psychic End Punisher",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 67% danh sách thi đấu gần đây."
         },
         {
           "cardId": 29301450,
           "name": "S:P Little Knight",
           "qty": 1,
-          "role": "extender",
-          "note": "Đích Extra Deck bổ sung; chỉ gọi khi đúng nguyên liệu và không bị khóa bởi engine."
+          "role": "utility",
+          "note": "Có trong 67% danh sách thi đấu gần đây."
         },
         {
           "cardId": 93039339,
           "name": "Super Starslayer TY-PHON - Sky Crisis",
           "qty": 1,
           "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
+          "note": "Có trong 67% danh sách thi đấu gần đây."
         },
         {
-          "cardId": 74997493,
-          "name": "Saryuja Skull Dread",
+          "cardId": 84815190,
+          "name": "Baronne de Fleur",
           "qty": 1,
           "role": "tech",
-          "note": "Có trong 71% danh sách thi đấu gần đây."
+          "note": "Có trong 50% danh sách thi đấu gần đây."
         },
         {
-          "cardId": 64276752,
-          "name": "Arc Rebellion Xyz Dragon",
+          "cardId": 24361622,
+          "name": "Hieratic Seal of the Heavenly Spheres",
           "qty": 1,
           "role": "tech",
-          "note": "Có trong 57% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 69840739,
-          "name": "Artifact Durendal",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 57% danh sách thi đấu gần đây."
+          "note": "Có trong 17% danh sách thi đấu gần đây."
         }
       ],
       "sources": [
         {
-          "title": "Yu-Gi-Oh! API v7: card effects",
-          "url": "https://db.ygoprodeck.com/api/v7/",
-          "accessed": "2026-10-01",
+          "title": "Master Duel Meta — Tenpai Dragon Deck Breakdown",
+          "url": "https://www.masterduelmeta.com/tier-list/deck-types/Tenpai%20Dragon",
+          "accessed": "2026-10-04",
+          "usage": "decklist-and-results"
+        },
+        {
+          "title": "YGOPRODeck API v7 — card effects and passcodes",
+          "url": "https://db.ygoprodeck.com/api/v7/cardinfo.php",
+          "accessed": "2026-10-04",
           "usage": "fact-check"
         },
         {
-          "title": "Master Duel Meta: danh sách mẫu Vanquish Soul K9",
-          "accessed": "2026-12-22",
+          "title": "Master Duel Meta: danh sách mẫu Tenpai Dragon",
+          "accessed": "2027-01-01",
           "usage": "data",
-          "url": "https://www.masterduelmeta.com/top-decks/duelist-cup-dlv.-max/december-2026/vanquish-soul-k9/cậu-bé-mùa-đông-❄️/lMnwP/"
+          "url": "https://www.masterduelmeta.com/top-decks/master-i/december-2026/tenpai-dragon/karma/1LmJt/"
         }
       ]
     },
@@ -13045,7 +13653,7 @@
       "archetypes": [
         "Chimera"
       ],
-      "featuredRank": 28,
+      "featuredRank": 30,
       "playstyleTags": [
         "fusion",
         "midrange",
@@ -13362,310 +13970,6 @@
           "accessed": "2026-12-14",
           "usage": "data",
           "url": "https://www.masterduelmeta.com/top-decks/master-i/december-2026/chimera/nb/5qG11/"
-        }
-      ]
-    },
-    {
-      "id": "labrynth",
-      "name": "Labrynth",
-      "contentLanguage": "vi",
-      "aliases": [
-        "Labrynth",
-        "Bài Labrynth"
-      ],
-      "format": "master-duel",
-      "archetypes": [
-        "Labrynth"
-      ],
-      "featuredRank": 29,
-      "playstyleTags": [
-        "control",
-        "trap-heavy",
-        "grind"
-      ],
-      "difficulty": "intermediate",
-      "meta": {
-        "tier": "rogue",
-        "asOf": "2026-10-04",
-        "source": "editorial",
-        "note": "MDM: Oct 2026 Master I, 2026-10-01. Có kết quả ladder/giải; không mặc định thuộc Tier List hiện tại."
-      },
-      "updatedAt": "2026-12-22",
-      "banlist": {
-        "version": "MD-2026-12-04",
-        "effectiveDate": "2026-12-04",
-        "verifiedOn": "2026-12-14"
-      },
-      "contentStatus": "in-review",
-      "coreCards": [
-        {
-          "cardId": 1225009,
-          "name": "Arianna the Labrynth Servant",
-          "qty": 3,
-          "role": "starter",
-          "note": "Normal Summon Arianna, tìm Big Welcome Labrynth."
-        },
-        {
-          "cardId": 92714517,
-          "name": "Big Welcome Labrynth",
-          "qty": 3,
-          "role": "engine",
-          "note": "Normal Summon Arianna, tìm Big Welcome Labrynth."
-        },
-        {
-          "cardId": 30748475,
-          "name": "Destructive Daruma Karma Cannon",
-          "qty": 2,
-          "role": "engine",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 37629703,
-          "name": "Labrynth Chandraglier",
-          "qty": 2,
-          "role": "engine",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 2511,
-          "name": "Labrynth Cooclock",
-          "qty": 1,
-          "role": "engine",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 74018812,
-          "name": "Labrynth Stovie Torbie",
-          "qty": 2,
-          "role": "engine",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 81497285,
-          "name": "Lady Labrynth of the Silver Castle",
-          "qty": 2,
-          "role": "engine",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 2347656,
-          "name": "Lovely Labrynth of the Silver Castle",
-          "qty": 1,
-          "role": "engine",
-          "note": "Big Welcome gọi Lovely từ Deck rồi trả Arianna về tay; xử lý trigger Lovely khi quái rời sân bởi Trap."
-        },
-        {
-          "cardId": 6351147,
-          "name": "Transaction Rollback",
-          "qty": 2,
-          "role": "engine",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 22377092,
-          "name": "Trap Holic",
-          "qty": 2,
-          "role": "engine",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 80101899,
-          "name": "Trap Trick",
-          "qty": 2,
-          "role": "engine",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 5380979,
-          "name": "Welcome Labrynth",
-          "qty": 2,
-          "role": "engine",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 73602965,
-          "name": "Arias the Labrynth Butler",
-          "qty": 2,
-          "role": "engine",
-          "note": "Có trong 83% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 83326048,
-          "name": "Dimensional Barrier",
-          "qty": 2,
-          "role": "engine",
-          "note": "Có trong 83% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 41165831,
-          "name": "Unchained Soul of Sharvara",
-          "qty": 1,
-          "role": "engine",
-          "note": "Có trong 33% danh sách thi đấu gần đây."
-        }
-      ],
-      "techCards": [
-        {
-          "cardId": 40366667,
-          "name": "Dominus Impulse",
-          "qty": 3,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 6325660,
-          "name": "Dominus Spark",
-          "qty": 3,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 23434538,
-          "name": "Maxx \"C\"",
-          "qty": 1,
-          "role": "hand-trap",
-          "note": "Rút theo Special Summon đối thủ sau khi hiệu ứng resolve."
-        },
-        {
-          "cardId": 58053438,
-          "name": "Songs of the Dominators",
-          "qty": 3,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 33995387,
-          "name": "Hero's Rule 1: Five Freedoms",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 50% danh sách thi đấu gần đây."
-        }
-      ],
-      "extraDeck": [
-        {
-          "cardId": 93039339,
-          "name": "Super Starslayer TY-PHON - Sky Crisis",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 83% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 71607202,
-          "name": "Muckraker From the Underworld",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 67% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 4731783,
-          "name": "A Bao A Qu, the Lightless Shadow",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 50% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 22850702,
-          "name": "Chaos Angel",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 50% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 90091224,
-          "name": "Dark Rebellion Xyz Dragon, Four Heavenly Dragons",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 50% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 46772449,
-          "name": "Evilswarm Exciton Knight",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 50% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 91279700,
-          "name": "Evilswarm Ophion",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 50% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 29301450,
-          "name": "S:P Little Knight",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 50% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 29479265,
-          "name": "Unchained Abomination",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 50% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 24269961,
-          "name": "Unchained Soul Lord of Yama",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 50% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 93084621,
-          "name": "Unchained Soul of Anguish",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 50% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 67680512,
-          "name": "Unchained Soul of Rage",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 50% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 4993187,
-          "name": "W:P Fancy Ball",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 50% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 12067160,
-          "name": "Gorgon of Zilofthonia",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 33% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 21419436,
-          "name": "Unchained Soul of Abominable Rage",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 33% danh sách thi đấu gần đây."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Master Duel Meta — Labrynth Deck Breakdown",
-          "url": "https://www.masterduelmeta.com/tier-list/deck-types/Labrynth",
-          "accessed": "2026-10-04",
-          "usage": "decklist-and-results"
-        },
-        {
-          "title": "YGOPRODeck API v7 — card effects and passcodes",
-          "url": "https://db.ygoprodeck.com/api/v7/cardinfo.php",
-          "accessed": "2026-10-04",
-          "usage": "fact-check"
-        },
-        {
-          "title": "Master Duel Meta: danh sách mẫu Labrynth",
-          "accessed": "2026-12-22",
-          "usage": "data",
-          "url": "https://www.masterduelmeta.com/top-decks/duelist-cup-stage-2-win-streaks/december-2026/labrynth/fish✧˚.🐟⋆/u6AAS/"
         }
       ]
     },
@@ -14192,303 +14496,6 @@
         "effectiveDate": "2026-12-04",
         "verifiedOn": "2026-12-14"
       }
-    },
-    {
-      "id": "tenpai-dragon",
-      "name": "Tenpai Dragon",
-      "contentLanguage": "vi",
-      "aliases": [
-        "Tenpai Dragon",
-        "Bài Tenpai Dragon"
-      ],
-      "format": "master-duel",
-      "archetypes": [
-        "Tenpai Dragon"
-      ],
-      "featuredRank": 30,
-      "playstyleTags": [
-        "going-second",
-        "otk",
-        "synchro"
-      ],
-      "difficulty": "intermediate",
-      "meta": {
-        "tier": "rogue",
-        "asOf": "2026-10-04",
-        "source": "editorial",
-        "note": "MDM: Sep 2026 Master I, 2026-09-20. Có kết quả ladder/giải; không mặc định thuộc Tier List hiện tại."
-      },
-      "updatedAt": "2026-12-31",
-      "banlist": {
-        "version": "MD-2026-12-04",
-        "effectiveDate": "2026-12-04",
-        "verifiedOn": "2026-12-14"
-      },
-      "contentStatus": "in-review",
-      "coreCards": [
-        {
-          "cardId": 70088809,
-          "name": "Fydraulis Harmonia",
-          "qty": 3,
-          "role": "engine",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 66730191,
-          "name": "Sangen Kaimen",
-          "qty": 1,
-          "role": "engine",
-          "note": "Normal Summon Paidra, tìm Sangen Kaimen."
-        },
-        {
-          "cardId": 30336082,
-          "name": "Sangen Summoning",
-          "qty": 1,
-          "role": "engine",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 91810826,
-          "name": "Tenpai Dragon Chundra",
-          "qty": 1,
-          "role": "engine",
-          "note": "Trong Battle Phase, dùng Kaimen tìm rồi Special Summon Chundra; chỉ thêm hiệu ứng triệu hồi khi kích hoạt trong Battle Phase."
-        },
-        {
-          "cardId": 65326118,
-          "name": "Tenpai Dragon Fadra",
-          "qty": 1,
-          "role": "engine",
-          "note": "Cho Chundra chiến đấu; đầu Damage Step gọi Fadra từ Deck. Ngoài Damage Step, dùng Quick Effect Synchro Bident bằng Chundra và Paidra."
-        },
-        {
-          "cardId": 23657016,
-          "name": "Tenpai Dragon Genroku",
-          "qty": 2,
-          "role": "engine",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 39931513,
-          "name": "Tenpai Dragon Paidra",
-          "qty": 3,
-          "role": "starter",
-          "note": "Normal Summon Paidra, tìm Sangen Kaimen."
-        }
-      ],
-      "techCards": [
-        {
-          "cardId": 14558127,
-          "name": "Ash Blossom & Joyous Spring",
-          "qty": 3,
-          "role": "hand-trap",
-          "note": "Chặn thêm bài, gửi từ Deck hoặc Special Summon từ Deck; chọn đúng hiệu ứng đối thủ."
-        },
-        {
-          "cardId": 40366667,
-          "name": "Dominus Impulse",
-          "qty": 3,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 59438930,
-          "name": "Ghost Ogre & Snow Rabbit",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 23434538,
-          "name": "Maxx \"C\"",
-          "qty": 1,
-          "role": "hand-trap",
-          "note": "Rút theo Special Summon đối thủ sau khi hiệu ứng resolve."
-        },
-        {
-          "cardId": 42141493,
-          "name": "Mulcharmy Fuwalos",
-          "qty": 3,
-          "role": "hand-trap",
-          "note": "Dùng khi không điều khiển bài để rút theo các triệu hồi từ Deck/Extra Deck."
-        },
-        {
-          "cardId": 84192580,
-          "name": "Mulcharmy Purulia",
-          "qty": 3,
-          "role": "hand-trap",
-          "note": "Dùng khi không điều khiển bài để rút theo các triệu hồi từ tay."
-        },
-        {
-          "cardId": 98476659,
-          "name": "Pot of Sloth",
-          "qty": 3,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 94145021,
-          "name": "Droll & Lock Bird",
-          "qty": 2,
-          "role": "hand-trap",
-          "note": "Sau lần thêm bài từ Main Deck đầu tiên, chặn các lần thêm tiếp theo trong lượt."
-        },
-        {
-          "cardId": 24299458,
-          "name": "Forbidden Droplet",
-          "qty": 3,
-          "role": "board-breaker",
-          "note": "Gửi bài làm cost để giảm ATK và negate; số quái tương ứng số bài gửi."
-        },
-        {
-          "cardId": 18144507,
-          "name": "Harpie's Feather Duster",
-          "qty": 1,
-          "role": "board-breaker",
-          "note": "Phá toàn bộ Spell/Trap đối thủ."
-        },
-        {
-          "cardId": 19613556,
-          "name": "Heavy Storm",
-          "qty": 1,
-          "role": "board-breaker",
-          "note": "Phá toàn bộ Spell/Trap cả hai bên; cân nhắc engine trên sân mình."
-        },
-        {
-          "cardId": 97268402,
-          "name": "Effect Veiler",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 40% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 14532163,
-          "name": "Lightning Storm",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 40% danh sách thi đấu gần đây."
-        }
-      ],
-      "extraDeck": [
-        {
-          "cardId": 93125329,
-          "name": "Golden Cloud Beast - Malong",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 48815792,
-          "name": "Hiita the Fire Charmer, Ablaze",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 87837090,
-          "name": "Kuibelt the Blade Dragon",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 82570174,
-          "name": "Sangenpai Bident Dragion",
-          "qty": 2,
-          "role": "boss",
-          "note": "Cho Chundra chiến đấu; đầu Damage Step gọi Fadra từ Deck. Ngoài Damage Step, dùng Quick Effect Synchro Bident bằng Chundra và Paidra."
-        },
-        {
-          "cardId": 18969888,
-          "name": "Sangenpai Transcendent Dragion",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 39402797,
-          "name": "Trident Dragion",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 80696379,
-          "name": "Odd-Eyes Meteorburst Dragon",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 80% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 29301450,
-          "name": "S:P Little Knight",
-          "qty": 1,
-          "role": "utility",
-          "note": "Có trong 80% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 93039339,
-          "name": "Super Starslayer TY-PHON - Sky Crisis",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 80% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 98506199,
-          "name": "Wind Pegasus @Ignister",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 80% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 73580471,
-          "name": "Black Rose Dragon",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 60% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 63533837,
-          "name": "Cyberse Quantum Dragon",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 60% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 73539069,
-          "name": "Striker Dragon",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 40% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 40509732,
-          "name": "Samurai Destroyer",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 20% danh sách thi đấu gần đây."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Master Duel Meta — Tenpai Dragon Deck Breakdown",
-          "url": "https://www.masterduelmeta.com/tier-list/deck-types/Tenpai%20Dragon",
-          "accessed": "2026-10-04",
-          "usage": "decklist-and-results"
-        },
-        {
-          "title": "YGOPRODeck API v7 — card effects and passcodes",
-          "url": "https://db.ygoprodeck.com/api/v7/cardinfo.php",
-          "accessed": "2026-10-04",
-          "usage": "fact-check"
-        },
-        {
-          "title": "Master Duel Meta: danh sách mẫu Tenpai Dragon",
-          "accessed": "2026-12-31",
-          "usage": "data",
-          "url": "https://www.masterduelmeta.com/top-decks/master-v/december-2026/tenpai-dragon/whalee/Z0qsw/"
-        }
-      ]
     },
     {
       "id": "azamina",
@@ -15449,6 +15456,310 @@
           "url": "https://www.masterduelmeta.com/top-decks/duelist-cup-dlv.-max/december-2026/dogmatika/guyfiericape/EEQVG/"
         }
       ]
+    },
+    {
+      "id": "fiendsmith-control",
+      "name": "Fiendsmith Control",
+      "contentLanguage": "vi",
+      "aliases": [],
+      "format": "master-duel",
+      "archetypes": [
+        "Fiendsmith Control"
+      ],
+      "contentStatus": "stub",
+      "coreCards": [
+        {
+          "cardId": 14558127,
+          "name": "Ash Blossom & Joyous Spring",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 72656408,
+          "name": "Bystial Baldrake",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 6637331,
+          "name": "Bystial Druiswurm",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 33854624,
+          "name": "Bystial Magnamhut",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 94145021,
+          "name": "Droll & Lock Bird",
+          "qty": 2,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 97651498,
+          "name": "Fabled Lurrie",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 60764609,
+          "name": "Fiendsmith Engraver",
+          "qty": 2,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 98567237,
+          "name": "Fiendsmith's Tract",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 28803166,
+          "name": "Lacrima the Crimson Tears",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 23434538,
+          "name": "Maxx \"C\"",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 42141493,
+          "name": "Mulcharmy Fuwalos",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 32731036,
+          "name": "The Bystial Lubellion",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 34090915,
+          "name": "Branded Regained",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 67% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 99989863,
+          "name": "Fiendsmith in Paradise",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 67% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 59438930,
+          "name": "Ghost Ogre & Snow Rabbit",
+          "qty": 2,
+          "role": "tech",
+          "note": "Có trong 67% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 30271097,
+          "name": "The Fallen & The Virtuous",
+          "qty": 2,
+          "role": "tech",
+          "note": "Có trong 67% danh sách thi đấu gần đây."
+        }
+      ],
+      "techCards": [
+        {
+          "cardId": 11761845,
+          "name": "Beast of Talwar",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 33% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 46533533,
+          "name": "Dipity",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 33% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 10045474,
+          "name": "Infinite Impermanence",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 33% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 63198739,
+          "name": "Primite Dragon Ether Beryl",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 33% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 29095457,
+          "name": "Primite Drillbeam",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 33% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 56506740,
+          "name": "Primite Lordly Lode",
+          "qty": 3,
+          "role": "tech",
+          "note": "Có trong 33% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 92501449,
+          "name": "Primite Roar",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 33% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 25311006,
+          "name": "Triple Tactics Talent",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 33% danh sách thi đấu gần đây."
+        }
+      ],
+      "extraDeck": [
+        {
+          "cardId": 79559912,
+          "name": "D/D/D Wave High King Caesar",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 32991300,
+          "name": "Fiendsmith's Agnumday",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 82135803,
+          "name": "Fiendsmith's Desirae",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 46640168,
+          "name": "Fiendsmith's Lacrima",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 2463794,
+          "name": "Fiendsmith's Requiem",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 49867899,
+          "name": "Fiendsmith's Sequence",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 71818935,
+          "name": "Moon of the Closed Heaven",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 29301450,
+          "name": "S:P Little Knight",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 100% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 87746184,
+          "name": "Albion the Branded Dragon",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 67% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 22850702,
+          "name": "Chaos Angel",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 67% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 78397661,
+          "name": "Ecclesia and the Dark Dragon",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 67% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 93860227,
+          "name": "Necroquip Princess",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 67% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 93039339,
+          "name": "Super Starslayer TY-PHON - Sky Crisis",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 67% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 71100270,
+          "name": "Goblin's Crazy Beast",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 33% danh sách thi đấu gần đây."
+        },
+        {
+          "cardId": 65741786,
+          "name": "I:P Masquerena",
+          "qty": 1,
+          "role": "tech",
+          "note": "Có trong 33% danh sách thi đấu gần đây."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Master Duel Meta: danh sách mẫu Fiendsmith Control",
+          "accessed": "2026-12-28",
+          "usage": "data",
+          "url": "https://www.masterduelmeta.com/top-decks/duelist-cup-dlv.-max/december-2026/fiendsmith-control/chaossound/HJ4UL/"
+        }
+      ],
+      "updatedAt": "2026-12-28",
+      "banlist": {
+        "version": "MD-2026-12-04",
+        "effectiveDate": "2026-12-04",
+        "verifiedOn": "2026-12-28"
+      }
     },
     {
       "id": "k9",
@@ -16964,310 +17275,6 @@
           "url": "https://www.masterduelmeta.com/top-decks/master-i/december-2026/exosister/ryouktkt/6-nyp/"
         }
       ]
-    },
-    {
-      "id": "fiendsmith-control",
-      "name": "Fiendsmith Control",
-      "contentLanguage": "vi",
-      "aliases": [],
-      "format": "master-duel",
-      "archetypes": [
-        "Fiendsmith Control"
-      ],
-      "contentStatus": "stub",
-      "coreCards": [
-        {
-          "cardId": 14558127,
-          "name": "Ash Blossom & Joyous Spring",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 72656408,
-          "name": "Bystial Baldrake",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 6637331,
-          "name": "Bystial Druiswurm",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 33854624,
-          "name": "Bystial Magnamhut",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 94145021,
-          "name": "Droll & Lock Bird",
-          "qty": 2,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 97651498,
-          "name": "Fabled Lurrie",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 60764609,
-          "name": "Fiendsmith Engraver",
-          "qty": 2,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 98567237,
-          "name": "Fiendsmith's Tract",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 28803166,
-          "name": "Lacrima the Crimson Tears",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 23434538,
-          "name": "Maxx \"C\"",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 42141493,
-          "name": "Mulcharmy Fuwalos",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 32731036,
-          "name": "The Bystial Lubellion",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 34090915,
-          "name": "Branded Regained",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 67% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 99989863,
-          "name": "Fiendsmith in Paradise",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 67% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 59438930,
-          "name": "Ghost Ogre & Snow Rabbit",
-          "qty": 2,
-          "role": "tech",
-          "note": "Có trong 67% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 30271097,
-          "name": "The Fallen & The Virtuous",
-          "qty": 2,
-          "role": "tech",
-          "note": "Có trong 67% danh sách thi đấu gần đây."
-        }
-      ],
-      "techCards": [
-        {
-          "cardId": 11761845,
-          "name": "Beast of Talwar",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 33% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 46533533,
-          "name": "Dipity",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 33% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 10045474,
-          "name": "Infinite Impermanence",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 33% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 63198739,
-          "name": "Primite Dragon Ether Beryl",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 33% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 29095457,
-          "name": "Primite Drillbeam",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 33% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 56506740,
-          "name": "Primite Lordly Lode",
-          "qty": 3,
-          "role": "tech",
-          "note": "Có trong 33% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 92501449,
-          "name": "Primite Roar",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 33% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 25311006,
-          "name": "Triple Tactics Talent",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 33% danh sách thi đấu gần đây."
-        }
-      ],
-      "extraDeck": [
-        {
-          "cardId": 79559912,
-          "name": "D/D/D Wave High King Caesar",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 32991300,
-          "name": "Fiendsmith's Agnumday",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 82135803,
-          "name": "Fiendsmith's Desirae",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 46640168,
-          "name": "Fiendsmith's Lacrima",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 2463794,
-          "name": "Fiendsmith's Requiem",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 49867899,
-          "name": "Fiendsmith's Sequence",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 71818935,
-          "name": "Moon of the Closed Heaven",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 29301450,
-          "name": "S:P Little Knight",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 100% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 87746184,
-          "name": "Albion the Branded Dragon",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 67% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 22850702,
-          "name": "Chaos Angel",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 67% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 78397661,
-          "name": "Ecclesia and the Dark Dragon",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 67% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 93860227,
-          "name": "Necroquip Princess",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 67% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 93039339,
-          "name": "Super Starslayer TY-PHON - Sky Crisis",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 67% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 71100270,
-          "name": "Goblin's Crazy Beast",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 33% danh sách thi đấu gần đây."
-        },
-        {
-          "cardId": 65741786,
-          "name": "I:P Masquerena",
-          "qty": 1,
-          "role": "tech",
-          "note": "Có trong 33% danh sách thi đấu gần đây."
-        }
-      ],
-      "sources": [
-        {
-          "title": "Master Duel Meta: danh sách mẫu Fiendsmith Control",
-          "accessed": "2026-12-28",
-          "usage": "data",
-          "url": "https://www.masterduelmeta.com/top-decks/duelist-cup-dlv.-max/december-2026/fiendsmith-control/chaossound/HJ4UL/"
-        }
-      ],
-      "updatedAt": "2026-12-28",
-      "banlist": {
-        "version": "MD-2026-12-04",
-        "effectiveDate": "2026-12-04",
-        "verifiedOn": "2026-12-28"
-      }
     },
     {
       "id": "gmx",
